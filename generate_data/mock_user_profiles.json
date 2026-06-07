@@ -1,0 +1,1022 @@
+[
+  {
+    "user_id": "U_001",
+    "username": "user001",
+    "display_name": "体验官01",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "景点",
+      "文化"
+    ],
+    "preference_tags": [
+      "文化地标",
+      "少排队",
+      "江景",
+      "安静",
+      "亲子友好"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "排队过久",
+      "环境闷"
+    ],
+    "preferred_districts": [
+      "黄浦",
+      "宝山",
+      "长宁",
+      "静安"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_002",
+    "username": "user002",
+    "display_name": "体验官02",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "文化",
+      "运动"
+    ],
+    "preference_tags": [
+      "雨天可去",
+      "文化地标",
+      "小众",
+      "地铁方便",
+      "夜景",
+      "低强度步行"
+    ],
+    "aversion_tags": [
+      "价格刺客",
+      "噪音大",
+      "动线复杂",
+      "停车困难"
+    ],
+    "preferred_districts": [
+      "松江",
+      "普陀",
+      "黄浦",
+      "杨浦"
+    ],
+    "budget_rmb": 500
+  },
+  {
+    "user_id": "U_003",
+    "username": "user003",
+    "display_name": "体验官03",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "文化",
+      "餐饮",
+      "运动",
+      "娱乐"
+    ],
+    "preference_tags": [
+      "亲子友好",
+      "雨天可去",
+      "少排队",
+      "文化地标",
+      "江景"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "环境闷"
+    ],
+    "preferred_districts": [
+      "杨浦",
+      "静安",
+      "松江"
+    ],
+    "budget_rmb": 120
+  },
+  {
+    "user_id": "U_004",
+    "username": "user004",
+    "display_name": "体验官04",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "文化",
+      "景点",
+      "娱乐",
+      "购物"
+    ],
+    "preference_tags": [
+      "性价比高",
+      "小众",
+      "安静"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "服务差",
+      "噪音大"
+    ],
+    "preferred_districts": [
+      "闵行",
+      "徐汇"
+    ],
+    "budget_rmb": 120
+  },
+  {
+    "user_id": "U_005",
+    "username": "user005",
+    "display_name": "体验官05",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "娱乐",
+      "购物",
+      "文化",
+      "餐饮"
+    ],
+    "preference_tags": [
+      "少排队",
+      "性价比高",
+      "安静"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "价格刺客",
+      "动线复杂",
+      "排队过久"
+    ],
+    "preferred_districts": [
+      "杨浦",
+      "闵行"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_006",
+    "username": "user006",
+    "display_name": "体验官06",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "购物",
+      "景点",
+      "运动",
+      "文化"
+    ],
+    "preference_tags": [
+      "地铁方便",
+      "亲子友好",
+      "江景",
+      "夜景",
+      "低强度步行",
+      "小众"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "动线复杂"
+    ],
+    "preferred_districts": [
+      "浦东",
+      "嘉定",
+      "松江"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_007",
+    "username": "user007",
+    "display_name": "体验官07",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "购物",
+      "运动",
+      "文化",
+      "景点"
+    ],
+    "preference_tags": [
+      "亲子友好",
+      "小众",
+      "夜景"
+    ],
+    "aversion_tags": [
+      "排队过久",
+      "噪音大"
+    ],
+    "preferred_districts": [
+      "虹口",
+      "宝山",
+      "徐汇",
+      "杨浦"
+    ],
+    "budget_rmb": 500
+  },
+  {
+    "user_id": "U_008",
+    "username": "user008",
+    "display_name": "体验官08",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "文化",
+      "娱乐",
+      "运动",
+      "餐饮"
+    ],
+    "preference_tags": [
+      "小众",
+      "雨天可去",
+      "安静",
+      "亲子友好"
+    ],
+    "aversion_tags": [
+      "噪音大",
+      "排队过久",
+      "环境闷",
+      "服务差"
+    ],
+    "preferred_districts": [
+      "杨浦",
+      "普陀"
+    ],
+    "budget_rmb": 180
+  },
+  {
+    "user_id": "U_009",
+    "username": "user009",
+    "display_name": "体验官09",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "娱乐",
+      "运动",
+      "景点"
+    ],
+    "preference_tags": [
+      "雨天可去",
+      "文化地标",
+      "低强度步行"
+    ],
+    "aversion_tags": [
+      "停车困难",
+      "儿童设施少"
+    ],
+    "preferred_districts": [
+      "浦东",
+      "静安",
+      "普陀"
+    ],
+    "budget_rmb": 180
+  },
+  {
+    "user_id": "U_010",
+    "username": "user010",
+    "display_name": "体验官10",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "景点",
+      "购物",
+      "娱乐"
+    ],
+    "preference_tags": [
+      "性价比高",
+      "亲子友好",
+      "安静",
+      "拍照出片",
+      "低强度步行",
+      "地铁方便"
+    ],
+    "aversion_tags": [
+      "儿童设施少",
+      "服务差",
+      "动线复杂"
+    ],
+    "preferred_districts": [
+      "宝山",
+      "静安"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_011",
+    "username": "user011",
+    "display_name": "体验官11",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "景点",
+      "娱乐",
+      "购物",
+      "运动"
+    ],
+    "preference_tags": [
+      "安静",
+      "小众",
+      "性价比高",
+      "亲子友好",
+      "夜景"
+    ],
+    "aversion_tags": [
+      "儿童设施少",
+      "环境闷",
+      "排队过久"
+    ],
+    "preferred_districts": [
+      "嘉定",
+      "浦东",
+      "徐汇",
+      "宝山"
+    ],
+    "budget_rmb": 260
+  },
+  {
+    "user_id": "U_012",
+    "username": "user012",
+    "display_name": "体验官12",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "运动",
+      "餐饮",
+      "景点",
+      "娱乐"
+    ],
+    "preference_tags": [
+      "小众",
+      "少排队",
+      "低强度步行",
+      "安静",
+      "文化地标",
+      "亲子友好"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "价格刺客"
+    ],
+    "preferred_districts": [
+      "普陀",
+      "长宁",
+      "虹口",
+      "嘉定"
+    ],
+    "budget_rmb": 500
+  },
+  {
+    "user_id": "U_013",
+    "username": "user013",
+    "display_name": "体验官13",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "景点",
+      "购物",
+      "运动"
+    ],
+    "preference_tags": [
+      "江景",
+      "少排队",
+      "小众",
+      "亲子友好"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "服务差",
+      "动线复杂"
+    ],
+    "preferred_districts": [
+      "静安",
+      "闵行",
+      "长宁",
+      "宝山"
+    ],
+    "budget_rmb": 120
+  },
+  {
+    "user_id": "U_014",
+    "username": "user014",
+    "display_name": "体验官14",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "购物",
+      "文化"
+    ],
+    "preference_tags": [
+      "小众",
+      "地铁方便",
+      "安静",
+      "文化地标",
+      "江景"
+    ],
+    "aversion_tags": [
+      "停车困难",
+      "噪音大",
+      "价格刺客"
+    ],
+    "preferred_districts": [
+      "嘉定",
+      "黄浦"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_015",
+    "username": "user015",
+    "display_name": "体验官15",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "餐饮",
+      "购物"
+    ],
+    "preference_tags": [
+      "江景",
+      "地铁方便",
+      "亲子友好",
+      "夜景",
+      "少排队"
+    ],
+    "aversion_tags": [
+      "儿童设施少",
+      "停车困难",
+      "噪音大"
+    ],
+    "preferred_districts": [
+      "黄浦",
+      "虹口"
+    ],
+    "budget_rmb": 180
+  },
+  {
+    "user_id": "U_016",
+    "username": "user016",
+    "display_name": "体验官16",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "购物",
+      "运动",
+      "景点"
+    ],
+    "preference_tags": [
+      "雨天可去",
+      "安静",
+      "文化地标"
+    ],
+    "aversion_tags": [
+      "噪音大",
+      "儿童设施少"
+    ],
+    "preferred_districts": [
+      "虹口",
+      "嘉定",
+      "黄浦"
+    ],
+    "budget_rmb": 120
+  },
+  {
+    "user_id": "U_017",
+    "username": "user017",
+    "display_name": "体验官17",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "运动",
+      "娱乐",
+      "文化"
+    ],
+    "preference_tags": [
+      "小众",
+      "江景",
+      "低强度步行"
+    ],
+    "aversion_tags": [
+      "噪音大",
+      "价格刺客",
+      "服务差",
+      "动线复杂"
+    ],
+    "preferred_districts": [
+      "普陀",
+      "宝山",
+      "松江",
+      "静安"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_018",
+    "username": "user018",
+    "display_name": "体验官18",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "购物",
+      "娱乐"
+    ],
+    "preference_tags": [
+      "亲子友好",
+      "低强度步行",
+      "少排队",
+      "小众",
+      "文化地标"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "服务差"
+    ],
+    "preferred_districts": [
+      "宝山",
+      "普陀",
+      "长宁"
+    ],
+    "budget_rmb": 260
+  },
+  {
+    "user_id": "U_019",
+    "username": "user019",
+    "display_name": "体验官19",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "餐饮",
+      "购物",
+      "景点",
+      "娱乐"
+    ],
+    "preference_tags": [
+      "文化地标",
+      "低强度步行",
+      "性价比高"
+    ],
+    "aversion_tags": [
+      "排队过久",
+      "停车困难",
+      "动线复杂"
+    ],
+    "preferred_districts": [
+      "虹口",
+      "普陀",
+      "嘉定"
+    ],
+    "budget_rmb": 120
+  },
+  {
+    "user_id": "U_020",
+    "username": "user020",
+    "display_name": "体验官20",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "购物",
+      "景点"
+    ],
+    "preference_tags": [
+      "安静",
+      "小众",
+      "文化地标"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "停车困难"
+    ],
+    "preferred_districts": [
+      "宝山",
+      "静安"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_021",
+    "username": "user021",
+    "display_name": "体验官21",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "娱乐",
+      "购物",
+      "运动"
+    ],
+    "preference_tags": [
+      "江景",
+      "夜景",
+      "拍照出片",
+      "小众",
+      "低强度步行"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "服务差",
+      "停车困难"
+    ],
+    "preferred_districts": [
+      "普陀",
+      "宝山",
+      "闵行"
+    ],
+    "budget_rmb": 500
+  },
+  {
+    "user_id": "U_022",
+    "username": "user022",
+    "display_name": "体验官22",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "娱乐",
+      "文化",
+      "购物",
+      "景点"
+    ],
+    "preference_tags": [
+      "亲子友好",
+      "雨天可去",
+      "夜景",
+      "小众"
+    ],
+    "aversion_tags": [
+      "停车困难",
+      "环境闷"
+    ],
+    "preferred_districts": [
+      "浦东",
+      "松江"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_023",
+    "username": "user023",
+    "display_name": "体验官23",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "景点",
+      "运动",
+      "文化",
+      "餐饮"
+    ],
+    "preference_tags": [
+      "江景",
+      "亲子友好",
+      "少排队",
+      "小众"
+    ],
+    "aversion_tags": [
+      "服务差",
+      "动线复杂",
+      "停车困难"
+    ],
+    "preferred_districts": [
+      "普陀",
+      "黄浦",
+      "虹口"
+    ],
+    "budget_rmb": 180
+  },
+  {
+    "user_id": "U_024",
+    "username": "user024",
+    "display_name": "体验官24",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "购物",
+      "景点",
+      "娱乐",
+      "餐饮"
+    ],
+    "preference_tags": [
+      "小众",
+      "低强度步行",
+      "拍照出片"
+    ],
+    "aversion_tags": [
+      "服务差",
+      "噪音大",
+      "儿童设施少"
+    ],
+    "preferred_districts": [
+      "虹口",
+      "松江"
+    ],
+    "budget_rmb": 260
+  },
+  {
+    "user_id": "U_025",
+    "username": "user025",
+    "display_name": "体验官25",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "娱乐",
+      "文化",
+      "景点"
+    ],
+    "preference_tags": [
+      "小众",
+      "夜景",
+      "性价比高",
+      "地铁方便",
+      "雨天可去"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "价格刺客"
+    ],
+    "preferred_districts": [
+      "黄浦",
+      "普陀",
+      "浦东"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_026",
+    "username": "user026",
+    "display_name": "体验官26",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "景点",
+      "餐饮",
+      "购物"
+    ],
+    "preference_tags": [
+      "文化地标",
+      "夜景",
+      "小众",
+      "拍照出片",
+      "性价比高"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "服务差",
+      "环境闷"
+    ],
+    "preferred_districts": [
+      "长宁",
+      "松江"
+    ],
+    "budget_rmb": 260
+  },
+  {
+    "user_id": "U_027",
+    "username": "user027",
+    "display_name": "体验官27",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "运动",
+      "娱乐"
+    ],
+    "preference_tags": [
+      "低强度步行",
+      "小众",
+      "拍照出片",
+      "地铁方便",
+      "性价比高"
+    ],
+    "aversion_tags": [
+      "停车困难",
+      "价格刺客",
+      "服务差"
+    ],
+    "preferred_districts": [
+      "徐汇",
+      "长宁",
+      "浦东"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_028",
+    "username": "user028",
+    "display_name": "体验官28",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "景点",
+      "餐饮",
+      "文化"
+    ],
+    "preference_tags": [
+      "安静",
+      "夜景",
+      "小众",
+      "文化地标"
+    ],
+    "aversion_tags": [
+      "价格刺客",
+      "排队过久"
+    ],
+    "preferred_districts": [
+      "闵行",
+      "徐汇",
+      "静安",
+      "浦东"
+    ],
+    "budget_rmb": 500
+  },
+  {
+    "user_id": "U_029",
+    "username": "user029",
+    "display_name": "体验官29",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "文化",
+      "景点"
+    ],
+    "preference_tags": [
+      "小众",
+      "地铁方便",
+      "性价比高",
+      "雨天可去",
+      "少排队"
+    ],
+    "aversion_tags": [
+      "儿童设施少",
+      "价格刺客",
+      "噪音大",
+      "动线复杂"
+    ],
+    "preferred_districts": [
+      "杨浦",
+      "虹口",
+      "普陀",
+      "黄浦"
+    ],
+    "budget_rmb": 180
+  },
+  {
+    "user_id": "U_030",
+    "username": "user030",
+    "display_name": "体验官30",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "景点",
+      "购物"
+    ],
+    "preference_tags": [
+      "雨天可去",
+      "亲子友好",
+      "小众",
+      "地铁方便",
+      "性价比高",
+      "安静"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "价格刺客",
+      "噪音大",
+      "服务差"
+    ],
+    "preferred_districts": [
+      "静安",
+      "长宁",
+      "松江",
+      "徐汇"
+    ],
+    "budget_rmb": 180
+  },
+  {
+    "user_id": "U_031",
+    "username": "user031",
+    "display_name": "体验官31",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "运动",
+      "餐饮"
+    ],
+    "preference_tags": [
+      "拍照出片",
+      "少排队",
+      "江景",
+      "地铁方便",
+      "文化地标"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "环境闷",
+      "价格刺客",
+      "停车困难"
+    ],
+    "preferred_districts": [
+      "闵行",
+      "徐汇",
+      "浦东"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_032",
+    "username": "user032",
+    "display_name": "体验官32",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "运动",
+      "购物"
+    ],
+    "preference_tags": [
+      "安静",
+      "亲子友好",
+      "雨天可去",
+      "少排队",
+      "小众",
+      "夜景"
+    ],
+    "aversion_tags": [
+      "儿童设施少",
+      "服务差",
+      "噪音大",
+      "排队过久"
+    ],
+    "preferred_districts": [
+      "嘉定",
+      "静安"
+    ],
+    "budget_rmb": 800
+  },
+  {
+    "user_id": "U_033",
+    "username": "user033",
+    "display_name": "体验官33",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "文化",
+      "景点",
+      "运动"
+    ],
+    "preference_tags": [
+      "文化地标",
+      "夜景",
+      "低强度步行",
+      "雨天可去",
+      "小众",
+      "安静"
+    ],
+    "aversion_tags": [
+      "服务差",
+      "价格刺客"
+    ],
+    "preferred_districts": [
+      "浦东",
+      "闵行",
+      "杨浦"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_034",
+    "username": "user034",
+    "display_name": "体验官34",
+    "travel_pace": "特种兵",
+    "preferred_categories": [
+      "景点",
+      "餐饮"
+    ],
+    "preference_tags": [
+      "安静",
+      "少排队",
+      "亲子友好"
+    ],
+    "aversion_tags": [
+      "停车困难",
+      "排队过久"
+    ],
+    "preferred_districts": [
+      "普陀",
+      "嘉定"
+    ],
+    "budget_rmb": 350
+  },
+  {
+    "user_id": "U_035",
+    "username": "user035",
+    "display_name": "体验官35",
+    "travel_pace": "慢节奏",
+    "preferred_categories": [
+      "餐饮",
+      "娱乐",
+      "文化",
+      "景点"
+    ],
+    "preference_tags": [
+      "安静",
+      "江景",
+      "地铁方便",
+      "少排队"
+    ],
+    "aversion_tags": [
+      "动线复杂",
+      "价格刺客",
+      "服务差",
+      "环境闷"
+    ],
+    "preferred_districts": [
+      "静安",
+      "宝山",
+      "杨浦",
+      "嘉定"
+    ],
+    "budget_rmb": 500
+  },
+  {
+    "user_id": "U_036",
+    "username": "user036",
+    "display_name": "体验官36",
+    "travel_pace": "适中",
+    "preferred_categories": [
+      "购物",
+      "文化",
+      "运动"
+    ],
+    "preference_tags": [
+      "亲子友好",
+      "少排队",
+      "拍照出片",
+      "性价比高",
+      "安静"
+    ],
+    "aversion_tags": [
+      "环境闷",
+      "价格刺客",
+      "停车困难"
+    ],
+    "preferred_districts": [
+      "杨浦",
+      "松江"
+    ],
+    "budget_rmb": 260
+  }
+]

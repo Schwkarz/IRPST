@@ -1,0 +1,45 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments / secrets
+.env
+*.env
+.venv/
+venv/
+server/backend/.env
+server/backend/.venv/
+
+# Frontend
+node_modules/
+dist/
+server/frontend/node_modules/
+server/frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Databases / caches
+*.sqlite3
+*.sqlite
+*.db
+
+# Docs working files
+server/docs/report_assets/
+server/docs/*_优化版.html
+server/docs/*_优化版_abs.html
+server/docs/*_优化版_abs.docx
+server/docs/*_优化版.docx
+server/docs/*_原稿备份_*.docx

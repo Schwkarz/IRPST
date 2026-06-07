@@ -1,0 +1,8611 @@
+[
+  {
+    "poi_id": "P_0001",
+    "name": "人民广场四季砂锅·新店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "黄浦",
+    "sub_area": "人民广场",
+    "address": "上海市黄浦区人民广场片区中山东二路73号",
+    "location": {
+      "lat": 31.232967,
+      "lng": 121.475417
+    },
+    "business_hours": "17:30-23:30",
+    "avg_price_rmb": 155,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "咖啡甜品",
+      "宠物友好"
+    ],
+    "highlights": [
+      "出餐快",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0002",
+    "name": "人民广场买手街区·城市店",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "黄浦",
+    "sub_area": "人民广场",
+    "address": "上海市黄浦区人民广场片区南京东路85号",
+    "location": {
+      "lat": 31.23394,
+      "lng": 121.463
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 265,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "商场",
+      "人多拥挤",
+      "价格刺客",
+      "伴手礼",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "品牌丰富",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.5
+  },
+  {
+    "poi_id": "P_0003",
+    "name": "夜景长廊黄浦·慢行段",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "黄浦",
+    "sub_area": "人民广场",
+    "address": "上海市黄浦区人民广场片区中山东二路76号",
+    "location": {
+      "lat": 31.236556,
+      "lng": 121.480299
+    },
+    "business_hours": "18:00-23:00",
+    "avg_price_rmb": 47,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜景",
+      "历史建筑",
+      "地铁方便",
+      "少排队",
+      "拍照出片",
+      "雨天可去"
+    ],
+    "highlights": [
+      "历史感强",
+      "步行友好",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0004",
+    "name": "沪味食社黄浦",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "黄浦",
+    "sub_area": "外滩",
+    "address": "上海市黄浦区外滩片区中山东二路142号",
+    "location": {
+      "lat": 31.237237,
+      "lng": 121.489874
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 42,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "本帮菜",
+      "价格刺客",
+      "宠物友好",
+      "少排队",
+      "素食友好"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0005",
+    "name": "社区Mall黄浦·南区",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "黄浦",
+    "sub_area": "外滩",
+    "address": "上海市黄浦区外滩片区南京东路143号",
+    "location": {
+      "lat": 31.244,
+      "lng": 121.484535
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 162,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "买手店",
+      "价格刺客",
+      "伴手礼",
+      "少排队",
+      "潮流买手店"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "品牌丰富",
+      "适合买礼物"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0006",
+    "name": "黄浦外滩·爵士酒吧",
+    "category": "娱乐",
+    "sub_category": "演出",
+    "district": "黄浦",
+    "sub_area": "外滩",
+    "address": "上海市黄浦区外滩片区南京东路128号",
+    "location": {
+      "lat": 31.234666,
+      "lng": 121.488741
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 109,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "演出",
+      "互动强",
+      "价格刺客",
+      "朋友聚会",
+      "雨天可去",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "适合团建"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0007",
+    "name": "黄浦·沪味食社",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "黄浦",
+    "sub_area": "豫园",
+    "address": "上海市黄浦区豫园片区南京东路164号",
+    "location": {
+      "lat": 31.230751,
+      "lng": 121.498924
+    },
+    "business_hours": "17:30-23:30",
+    "avg_price_rmb": 108,
+    "stay_time_min": 55,
+    "recommended_duration_min": 55,
+    "tags": [
+      "轻晚餐",
+      "夜宵",
+      "小众",
+      "排队稳定",
+      "素食友好",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0008",
+    "name": "黄浦豫园·社区Mall",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "黄浦",
+    "sub_area": "豫园",
+    "address": "上海市黄浦区豫园片区淮海中路192号",
+    "location": {
+      "lat": 31.230012,
+      "lng": 121.501597
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 260,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "伴手礼",
+      "人多拥挤",
+      "停车方便",
+      "品牌集合",
+      "地铁方便",
+      "雨天可去"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "适合买礼物"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0009",
+    "name": "城市书房黄浦·公共客厅",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "黄浦",
+    "sub_area": "豫园",
+    "address": "上海市黄浦区豫园片区淮海中路199号",
+    "location": {
+      "lat": 31.220574,
+      "lng": 121.499453
+    },
+    "business_hours": "09:00-17:00",
+    "avg_price_rmb": 26,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "美术馆",
+      "亲子友好",
+      "地铁方便",
+      "安静",
+      "少排队",
+      "建筑可看",
+      "拍照出片",
+      "雨天可去"
+    ],
+    "highlights": [
+      "内容密度高",
+      "适合慢逛"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0010",
+    "name": "新天地弄堂面馆",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "黄浦",
+    "sub_area": "新天地",
+    "address": "上海市黄浦区新天地片区南京东路222号",
+    "location": {
+      "lat": 31.223555,
+      "lng": 121.468488
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 217,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "宠物友好",
+      "小众"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "适合聊天"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.5
+  },
+  {
+    "poi_id": "P_0011",
+    "name": "奥莱天地黄浦·旗舰馆",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "黄浦",
+    "sub_area": "新天地",
+    "address": "上海市黄浦区新天地片区福州路261号",
+    "location": {
+      "lat": 31.221234,
+      "lng": 121.471041
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 173,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "市集",
+      "亲子友好",
+      "伴手礼",
+      "停车方便",
+      "室内好逛",
+      "少排队",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "雨天友好"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.5
+  },
+  {
+    "poi_id": "P_0012",
+    "name": "综合球馆黄浦·夜跑线",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "黄浦",
+    "sub_area": "新天地",
+    "address": "上海市黄浦区新天地片区福州路228号",
+    "location": {
+      "lat": 31.220955,
+      "lng": 121.474604
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 17,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "轻运动",
+      "亲子友好",
+      "低强度步行",
+      "夜跑",
+      "少排队",
+      "户外",
+      "淋浴方便",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0013",
+    "name": "静安静安寺·梧桐小馆",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "静安",
+    "sub_area": "静安寺",
+    "address": "上海市静安区静安寺片区南京西路269号",
+    "location": {
+      "lat": 31.222707,
+      "lng": 121.447583
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 129,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "本帮菜",
+      "价格刺客",
+      "夜宵",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "套餐划算",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.2
+  },
+  {
+    "poi_id": "P_0014",
+    "name": "静安·亲子商业街·南区",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "静安",
+    "sub_area": "静安寺",
+    "address": "上海市静安区静安寺片区南京西路262号",
+    "location": {
+      "lat": 31.221,
+      "lng": 121.440181
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 204,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "商场",
+      "亲子友好",
+      "价格刺客",
+      "品牌集合"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "餐饮选择多"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0015",
+    "name": "静安·历史街区·城市更新点",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "静安",
+    "sub_area": "静安寺",
+    "address": "上海市静安区静安寺片区愚园路285号",
+    "location": {
+      "lat": 31.22501,
+      "lng": 121.448602
+    },
+    "business_hours": "17:30-22:30",
+    "avg_price_rmb": 30,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜景",
+      "亲子友好",
+      "少排队",
+      "拍照出片",
+      "文化地标",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0016",
+    "name": "沪味食社静安·老街店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "静安",
+    "sub_area": "南京西路",
+    "address": "上海市静安区南京西路片区南京西路312号",
+    "location": {
+      "lat": 31.223844,
+      "lng": 121.464125
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 139,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "价格刺客",
+      "小众",
+      "少排队",
+      "江景",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "深夜营业"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0017",
+    "name": "静安南京西路·亲子商业街",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "静安",
+    "sub_area": "南京西路",
+    "address": "上海市静安区南京西路片区北京西路361号",
+    "location": {
+      "lat": 31.224641,
+      "lng": 121.463373
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 155,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "伴手礼",
+      "亲子友好",
+      "室内好逛",
+      "潮流买手店",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "适合买礼物"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0018",
+    "name": "复古电玩馆静安·实验场",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "静安",
+    "sub_area": "南京西路",
+    "address": "上海市静安区南京西路片区愚园路336号",
+    "location": {
+      "lat": 31.230586,
+      "lng": 121.455003
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 67,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "夜生活",
+      "人多拥挤",
+      "价格刺客",
+      "新手友好",
+      "朋友聚会"
+    ],
+    "highlights": [
+      "互动强",
+      "雨天稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0019",
+    "name": "梧桐小馆静安",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "静安",
+    "sub_area": "苏河湾",
+    "address": "上海市静安区苏河湾片区愚园路385号",
+    "location": {
+      "lat": 31.24914,
+      "lng": 121.462629
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 217,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "咖啡甜品",
+      "亲子友好",
+      "小众",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0020",
+    "name": "苏河湾潮流中心",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "静安",
+    "sub_area": "苏河湾",
+    "address": "上海市静安区苏河湾片区南京西路366号",
+    "location": {
+      "lat": 31.247535,
+      "lng": 121.469714
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 127,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "亲子友好",
+      "伴手礼",
+      "品牌集合",
+      "室内好逛",
+      "少排队",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0021",
+    "name": "静安·设计展厅",
+    "category": "文化",
+    "sub_category": "影像空间",
+    "district": "静安",
+    "sub_area": "苏河湾",
+    "address": "上海市静安区苏河湾片区西藏北路395号",
+    "location": {
+      "lat": 31.242055,
+      "lng": 121.471
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 82,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "影像空间",
+      "安静",
+      "小众",
+      "少排队",
+      "展览",
+      "建筑可看",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0022",
+    "name": "静安·蟹粉面庄·老街店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "静安",
+    "sub_area": "大宁",
+    "address": "上海市静安区大宁片区愚园路434号",
+    "location": {
+      "lat": 31.257,
+      "lng": 121.444242
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 144,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "本帮菜",
+      "宠物友好",
+      "性价比高",
+      "排队稳定",
+      "素食友好"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "套餐划算",
+      "适合聊天"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0023",
+    "name": "静安·百货公馆·精选馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "静安",
+    "sub_area": "大宁",
+    "address": "上海市静安区大宁片区愚园路457号",
+    "location": {
+      "lat": 31.257,
+      "lng": 121.44434
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 302,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "买手店",
+      "亲子友好",
+      "人多拥挤",
+      "地铁方便",
+      "潮流买手店",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0024",
+    "name": "大宁水岸健走线·体验馆",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "静安",
+    "sub_area": "大宁",
+    "address": "上海市静安区大宁片区北京西路473号",
+    "location": {
+      "lat": 31.249065,
+      "lng": 121.438667
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 29,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜跑",
+      "亲子友好",
+      "人少",
+      "少排队",
+      "户外",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "适合晨间"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0025",
+    "name": "徐家汇弄堂面馆·旗舰店",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "徐汇",
+    "sub_area": "徐家汇",
+    "address": "上海市徐汇区徐家汇片区龙华中路447号",
+    "location": {
+      "lat": 31.185345,
+      "lng": 121.443543
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 187,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "轻晚餐",
+      "亲子友好",
+      "人多拥挤",
+      "江景",
+      "素食友好",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "招牌菜稳定",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0026",
+    "name": "徐家汇奥莱天地·北座",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "徐汇",
+    "sub_area": "徐家汇",
+    "address": "上海市徐汇区徐家汇片区衡山路483号",
+    "location": {
+      "lat": 31.184586,
+      "lng": 121.443306
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 252,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "逛街",
+      "亲子友好",
+      "价格刺客",
+      "伴手礼",
+      "停车方便",
+      "少排队",
+      "雨天可去"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "适合买礼物",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0027",
+    "name": "海派影像馆徐汇·西岸",
+    "category": "景点",
+    "sub_category": "城市漫步",
+    "district": "徐汇",
+    "sub_area": "徐家汇",
+    "address": "上海市徐汇区徐家汇片区衡山路501号",
+    "location": {
+      "lat": 31.185596,
+      "lng": 121.435296
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 111,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "城市漫步",
+      "夜景",
+      "江边散步",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "步行友好",
+      "视野开阔"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0028",
+    "name": "衡山路江畔烤肉·旗舰店",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "徐汇",
+    "sub_area": "衡山路",
+    "address": "上海市徐汇区衡山路片区龙华中路506号",
+    "location": {
+      "lat": 31.201839,
+      "lng": 121.444194
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 127,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "咖啡甜品",
+      "地铁方便",
+      "小众",
+      "少排队",
+      "本帮菜",
+      "素食友好",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0029",
+    "name": "徐汇·设计师集合店·精选馆",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "徐汇",
+    "sub_area": "衡山路",
+    "address": "上海市徐汇区衡山路片区天钥桥路567号",
+    "location": {
+      "lat": 31.209388,
+      "lng": 121.441403
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 149,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "市集",
+      "价格刺客",
+      "伴手礼",
+      "品牌集合",
+      "地铁方便",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "适合买礼物"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0030",
+    "name": "光影体验馆徐汇·夜场",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "徐汇",
+    "sub_area": "衡山路",
+    "address": "上海市徐汇区衡山路片区天钥桥路561号",
+    "location": {
+      "lat": 31.217,
+      "lng": 121.45078
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 179,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "手作体验",
+      "价格刺客",
+      "少排队",
+      "新手友好",
+      "沉浸体验"
+    ],
+    "highlights": [
+      "夜间可去",
+      "氛围热闹"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0031",
+    "name": "徐汇龙华·青团茶室",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "徐汇",
+    "sub_area": "龙华",
+    "address": "上海市徐汇区龙华片区瑞宁路559号",
+    "location": {
+      "lat": 31.170269,
+      "lng": 121.450354
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 223,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "轻晚餐",
+      "价格刺客",
+      "咖啡甜品",
+      "排队稳定",
+      "素食友好"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0032",
+    "name": "龙华里弄市集·精选馆",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "徐汇",
+    "sub_area": "龙华",
+    "address": "上海市徐汇区龙华片区衡山路565号",
+    "location": {
+      "lat": 31.171694,
+      "lng": 121.448863
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 188,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "市集",
+      "价格刺客",
+      "地铁方便",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.1
+  },
+  {
+    "poi_id": "P_0033",
+    "name": "徐汇龙华·影像中心",
+    "category": "文化",
+    "sub_category": "影像空间",
+    "district": "徐汇",
+    "sub_area": "龙华",
+    "address": "上海市徐汇区龙华片区龙华中路591号",
+    "location": {
+      "lat": 31.165836,
+      "lng": 121.460699
+    },
+    "business_hours": "11:00-21:30",
+    "avg_price_rmb": 12,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "影像空间",
+      "书店",
+      "人文气质",
+      "安静",
+      "少排队",
+      "展览",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "展陈清晰",
+      "适合慢逛"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0034",
+    "name": "沪味食社徐汇·老街店",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "徐汇",
+    "sub_area": "西岸",
+    "address": "上海市徐汇区西岸片区天钥桥路629号",
+    "location": {
+      "lat": 31.180723,
+      "lng": 121.466215
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 218,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "咖啡甜品",
+      "人多拥挤",
+      "价格刺客",
+      "地铁方便",
+      "宠物友好",
+      "排队稳定",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0035",
+    "name": "徐汇·买手街区·旗舰馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "徐汇",
+    "sub_area": "西岸",
+    "address": "上海市徐汇区西岸片区瑞宁路674号",
+    "location": {
+      "lat": 31.183199,
+      "lng": 121.474
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 118,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "伴手礼",
+      "少排队",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "餐饮选择多"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.4
+  },
+  {
+    "poi_id": "P_0036",
+    "name": "水岸健走线徐汇·社区店",
+    "category": "运动",
+    "sub_category": "骑行",
+    "district": "徐汇",
+    "sub_area": "西岸",
+    "address": "上海市徐汇区西岸片区天钥桥路670号",
+    "location": {
+      "lat": 31.186045,
+      "lng": 121.472844
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 143,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "骑行",
+      "亲子友好",
+      "低强度步行",
+      "夜跑",
+      "少排队",
+      "淋浴方便",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "路线开阔",
+      "适合轻运动"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0037",
+    "name": "中山公园沪味食社·新店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "长宁",
+    "sub_area": "中山公园",
+    "address": "上海市长宁区中山公园片区天山路660号",
+    "location": {
+      "lat": 31.213656,
+      "lng": 121.419044
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 229,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "本帮菜",
+      "夜宵",
+      "性价比高",
+      "江景"
+    ],
+    "highlights": [
+      "出餐快",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0038",
+    "name": "长宁中山公园·生活广场",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "长宁",
+    "sub_area": "中山公园",
+    "address": "上海市长宁区中山公园片区愚园路716号",
+    "location": {
+      "lat": 31.217197,
+      "lng": 121.418746
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 251,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "逛街",
+      "亲子友好",
+      "停车方便",
+      "品牌集合",
+      "少排队",
+      "潮流买手店",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 1,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0039",
+    "name": "中山公园夜景长廊",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "长宁",
+    "sub_area": "中山公园",
+    "address": "上海市长宁区中山公园片区天山路687号",
+    "location": {
+      "lat": 31.211324,
+      "lng": 121.415499
+    },
+    "business_hours": "08:30-17:30",
+    "avg_price_rmb": 0,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "滨江",
+      "低强度步行",
+      "免费",
+      "少排队",
+      "拍照出片"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0040",
+    "name": "白玉兰小馆长宁·老街店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "长宁",
+    "sub_area": "虹桥",
+    "address": "上海市长宁区虹桥片区虹桥路752号",
+    "location": {
+      "lat": 31.195435,
+      "lng": 121.381851
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 128,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "人多拥挤",
+      "咖啡甜品",
+      "小众",
+      "性价比高"
+    ],
+    "highlights": [
+      "套餐划算",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0041",
+    "name": "虹桥奥莱天地·精选馆",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "长宁",
+    "sub_area": "虹桥",
+    "address": "上海市长宁区虹桥片区愚园路717号",
+    "location": {
+      "lat": 31.188679,
+      "lng": 121.379175
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 89,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "商场",
+      "价格刺客",
+      "伴手礼",
+      "地铁方便",
+      "室内好逛",
+      "潮流买手店"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0042",
+    "name": "虹桥光影体验馆·实验场",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "长宁",
+    "sub_area": "虹桥",
+    "address": "上海市长宁区虹桥片区天山路741号",
+    "location": {
+      "lat": 31.203301,
+      "lng": 121.373295
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 218,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "夜生活",
+      "新手友好",
+      "沉浸体验",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "适合团建",
+      "雨天稳定"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.1
+  },
+  {
+    "poi_id": "P_0043",
+    "name": "长宁新华路·四季砂锅",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "长宁",
+    "sub_area": "新华路",
+    "address": "上海市长宁区新华路片区新华路20号",
+    "location": {
+      "lat": 31.204068,
+      "lng": 121.426768
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 213,
+    "stay_time_min": 55,
+    "recommended_duration_min": 55,
+    "tags": [
+      "轻晚餐",
+      "亲子友好",
+      "价格刺客",
+      "少排队",
+      "性价比高",
+      "素食友好"
+    ],
+    "highlights": [
+      "可看江景",
+      "深夜营业"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.8
+  },
+  {
+    "poi_id": "P_0044",
+    "name": "长宁·社区Mall",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "长宁",
+    "sub_area": "新华路",
+    "address": "上海市长宁区新华路片区愚园路789号",
+    "location": {
+      "lat": 31.20372,
+      "lng": 121.41737
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 188,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "商场",
+      "亲子友好",
+      "价格刺客",
+      "室内好逛",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "餐饮选择多"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0045",
+    "name": "新华路社区美术馆",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "长宁",
+    "sub_area": "新华路",
+    "address": "上海市长宁区新华路片区虹桥路796号",
+    "location": {
+      "lat": 31.205107,
+      "lng": 121.415809
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 70,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "展览",
+      "亲子友好",
+      "小众",
+      "少排队",
+      "建筑可看"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "适合慢逛"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0046",
+    "name": "古北梧桐小馆·江景店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "长宁",
+    "sub_area": "古北",
+    "address": "上海市长宁区古北片区天山路26号",
+    "location": {
+      "lat": 31.195549,
+      "lng": 121.403424
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 111,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "本帮菜",
+      "亲子友好",
+      "排队稳定"
+    ],
+    "highlights": [
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0047",
+    "name": "古北百货公馆·精选馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "长宁",
+    "sub_area": "古北",
+    "address": "上海市长宁区古北片区愚园路87号",
+    "location": {
+      "lat": 31.190685,
+      "lng": 121.412353
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 101,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "买手店",
+      "价格刺客",
+      "伴手礼",
+      "品牌集合",
+      "少排队",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "适合买礼物"
+    ],
+    "crowd_level": 4,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0048",
+    "name": "长宁·夜跑公园·体验馆",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "长宁",
+    "sub_area": "古北",
+    "address": "上海市长宁区古北片区虹桥路115号",
+    "location": {
+      "lat": 31.186,
+      "lng": 121.405174
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 43,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜跑",
+      "亲子友好",
+      "少排队",
+      "新手友好",
+      "淋浴方便",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "路线开阔",
+      "适合晨间"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0049",
+    "name": "普陀·弄堂面馆·社区店",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "普陀",
+    "sub_area": "环球港",
+    "address": "上海市普陀区环球港片区金沙江路76号",
+    "location": {
+      "lat": 31.236,
+      "lng": 121.417127
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 158,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "轻晚餐",
+      "亲子友好",
+      "夜宵",
+      "本帮菜",
+      "素食友好",
+      "适合约会",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "套餐划算"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0050",
+    "name": "普陀·社区Mall·北座",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "普陀",
+    "sub_area": "环球港",
+    "address": "上海市普陀区环球港片区金沙江路101号",
+    "location": {
+      "lat": 31.236,
+      "lng": 121.41212
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 319,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "市集",
+      "少排队",
+      "潮流买手店",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "雨天友好"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0051",
+    "name": "普陀·城市观景台·东区",
+    "category": "景点",
+    "sub_category": "城市漫步",
+    "district": "普陀",
+    "sub_area": "环球港",
+    "address": "上海市普陀区环球港片区中山北路111号",
+    "location": {
+      "lat": 31.236,
+      "lng": 121.405076
+    },
+    "business_hours": "17:30-22:30",
+    "avg_price_rmb": 87,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "城市漫步",
+      "亲子友好",
+      "人多拥挤",
+      "免费",
+      "夜景",
+      "文化地标"
+    ],
+    "highlights": [
+      "历史感强",
+      "夜景好看",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0052",
+    "name": "真如江畔烤肉",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "普陀",
+    "sub_area": "真如",
+    "address": "上海市普陀区真如片区光新路132号",
+    "location": {
+      "lat": 31.253665,
+      "lng": 121.406272
+    },
+    "business_hours": "17:30-23:30",
+    "avg_price_rmb": 85,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "轻晚餐",
+      "少排队",
+      "江景",
+      "素食友好",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0053",
+    "name": "普陀真如·亲子商业街",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "普陀",
+    "sub_area": "真如",
+    "address": "上海市普陀区真如片区光新路168号",
+    "location": {
+      "lat": 31.253983,
+      "lng": 121.399518
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 147,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "商场",
+      "伴手礼",
+      "地铁方便",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0054",
+    "name": "普陀·Livehouse·二店",
+    "category": "娱乐",
+    "sub_category": "沉浸体验",
+    "district": "普陀",
+    "sub_area": "真如",
+    "address": "上海市普陀区真如片区曹杨路192号",
+    "location": {
+      "lat": 31.251976,
+      "lng": 121.396073
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 153,
+    "stay_time_min": 110,
+    "recommended_duration_min": 110,
+    "tags": [
+      "沉浸体验",
+      "人多拥挤",
+      "价格刺客",
+      "夜生活",
+      "解压",
+      "音乐现场"
+    ],
+    "highlights": [
+      "互动强",
+      "内容新鲜",
+      "夜间可去",
+      "适合团建"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0055",
+    "name": "普陀苏州河普陀段·四季砂锅",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "普陀",
+    "sub_area": "苏州河普陀段",
+    "address": "上海市普陀区苏州河普陀段片区中山北路225号",
+    "location": {
+      "lat": 31.246626,
+      "lng": 121.440858
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 44,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "咖啡甜品",
+      "人多拥挤",
+      "本帮菜",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "深夜营业"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0056",
+    "name": "普陀苏州河普陀段·亲子商业街",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "普陀",
+    "sub_area": "苏州河普陀段",
+    "address": "上海市普陀区苏州河普陀段片区金沙江路234号",
+    "location": {
+      "lat": 31.24902,
+      "lng": 121.438659
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 221,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "商场",
+      "亲子友好",
+      "人多拥挤",
+      "停车方便",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "适合买礼物",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0057",
+    "name": "普陀苏州河普陀段·影像中心",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "普陀",
+    "sub_area": "苏州河普陀段",
+    "address": "上海市普陀区苏州河普陀段片区光新路265号",
+    "location": {
+      "lat": 31.246159,
+      "lng": 121.434425
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 9,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "美术馆",
+      "人文气质",
+      "安静",
+      "讲解友好"
+    ],
+    "highlights": [
+      "内容密度高",
+      "展陈清晰",
+      "建筑有特色"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0058",
+    "name": "桃浦梧桐小馆",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "普陀",
+    "sub_area": "桃浦",
+    "address": "上海市普陀区桃浦片区金沙江路231号",
+    "location": {
+      "lat": 31.280961,
+      "lng": 121.385769
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 166,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "咖啡甜品",
+      "宠物友好",
+      "小众",
+      "少排队",
+      "性价比高",
+      "排队稳定",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "招牌菜稳定",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0059",
+    "name": "桃浦生活广场",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "普陀",
+    "sub_area": "桃浦",
+    "address": "上海市普陀区桃浦片区曹杨路285号",
+    "location": {
+      "lat": 31.281958,
+      "lng": 121.386083
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 238,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "逛街",
+      "亲子友好",
+      "停车方便",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.8
+  },
+  {
+    "poi_id": "P_0060",
+    "name": "普陀·水岸健走线·体验馆",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "普陀",
+    "sub_area": "桃浦",
+    "address": "上海市普陀区桃浦片区金沙江路315号",
+    "location": {
+      "lat": 31.287551,
+      "lng": 121.378461
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 177,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "健身",
+      "亲子友好",
+      "少排队",
+      "户外",
+      "新手友好",
+      "淋浴方便",
+      "需要预约"
+    ],
+    "highlights": [
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "步行友好",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0061",
+    "name": "虹口·青团茶室·江景店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "虹口",
+    "sub_area": "北外滩",
+    "address": "上海市虹口区北外滩片区四川北路291号",
+    "location": {
+      "lat": 31.256836,
+      "lng": 121.489024
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 132,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "本帮菜",
+      "亲子友好",
+      "宠物友好",
+      "排队稳定",
+      "江景",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0062",
+    "name": "北外滩潮流中心·旗舰馆",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "虹口",
+    "sub_area": "北外滩",
+    "address": "上海市虹口区北外滩片区四川北路324号",
+    "location": {
+      "lat": 31.254785,
+      "lng": 121.500646
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 72,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "市集",
+      "伴手礼",
+      "少排队",
+      "设计感强",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 1,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0063",
+    "name": "北外滩夜景长廊",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "虹口",
+    "sub_area": "北外滩",
+    "address": "上海市虹口区北外滩片区海伦路341号",
+    "location": {
+      "lat": 31.250871,
+      "lng": 121.495742
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 16,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜景",
+      "人多拥挤",
+      "免费",
+      "拍照出片",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "步行友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0064",
+    "name": "鲁迅公园江畔烤肉·社区店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "虹口",
+    "sub_area": "鲁迅公园",
+    "address": "上海市虹口区鲁迅公园片区曲阳路370号",
+    "location": {
+      "lat": 31.269841,
+      "lng": 121.48046
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 142,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "本帮菜",
+      "亲子友好",
+      "咖啡甜品",
+      "宠物友好",
+      "少排队",
+      "江景",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0065",
+    "name": "设计师集合店虹口",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "虹口",
+    "sub_area": "鲁迅公园",
+    "address": "上海市虹口区鲁迅公园片区海伦路398号",
+    "location": {
+      "lat": 31.272135,
+      "lng": 121.48453
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 81,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "市集",
+      "人多拥挤",
+      "室内好逛",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0066",
+    "name": "虹口·沉浸剧场·二店",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "虹口",
+    "sub_area": "鲁迅公园",
+    "address": "上海市虹口区鲁迅公园片区东大名路397号",
+    "location": {
+      "lat": 31.271663,
+      "lng": 121.478427
+    },
+    "business_hours": "19:00-02:00",
+    "avg_price_rmb": 135,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜生活",
+      "互动强",
+      "价格刺客",
+      "解压",
+      "需要预约"
+    ],
+    "highlights": [
+      "互动强",
+      "内容新鲜",
+      "夜间可去",
+      "适合团建"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0067",
+    "name": "虹口·沪味食社·江景店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "虹口",
+    "sub_area": "四川北路",
+    "address": "上海市虹口区四川北路片区四川北路424号",
+    "location": {
+      "lat": 31.262224,
+      "lng": 121.479593
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 69,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "本帮菜",
+      "亲子友好",
+      "价格刺客",
+      "夜宵",
+      "排队稳定",
+      "适合约会",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0068",
+    "name": "生活广场虹口·精选馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "虹口",
+    "sub_area": "四川北路",
+    "address": "上海市虹口区四川北路片区东大名路439号",
+    "location": {
+      "lat": 31.258831,
+      "lng": 121.490508
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 258,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "伴手礼",
+      "品牌集合",
+      "室内好逛",
+      "少排队",
+      "潮流买手店",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0069",
+    "name": "四川北路公共阅读馆·夜间展",
+    "category": "文化",
+    "sub_category": "书店",
+    "district": "虹口",
+    "sub_area": "四川北路",
+    "address": "上海市虹口区四川北路片区海伦路432号",
+    "location": {
+      "lat": 31.269333,
+      "lng": 121.483261
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 31,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "书店",
+      "亲子友好",
+      "展览",
+      "建筑可看",
+      "讲解友好",
+      "雨天可去"
+    ],
+    "highlights": [
+      "展陈清晰",
+      "建筑有特色"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0070",
+    "name": "虹口曲阳·蟹粉面庄",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "虹口",
+    "sub_area": "曲阳",
+    "address": "上海市虹口区曲阳片区四川北路464号",
+    "location": {
+      "lat": 31.270645,
+      "lng": 121.497615
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 33,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "轻晚餐",
+      "亲子友好",
+      "咖啡甜品",
+      "夜宵",
+      "少排队",
+      "适合约会",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "招牌菜稳定",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0071",
+    "name": "虹口曲阳·滨江商场",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "虹口",
+    "sub_area": "曲阳",
+    "address": "上海市虹口区曲阳片区海伦路450号",
+    "location": {
+      "lat": 31.285009,
+      "lng": 121.494112
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 125,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "逛街",
+      "伴手礼",
+      "停车方便",
+      "地铁方便",
+      "少排队",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0072",
+    "name": "曲阳轻健身房",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "虹口",
+    "sub_area": "曲阳",
+    "address": "上海市虹口区曲阳片区东大名路511号",
+    "location": {
+      "lat": 31.285253,
+      "lng": 121.497256
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 66,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "轻运动",
+      "亲子友好",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "休息区充足",
+      "路线开阔",
+      "适合晨间"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0073",
+    "name": "五角场青团茶室·社区店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "杨浦",
+    "sub_area": "五角场",
+    "address": "上海市杨浦区五角场片区大学路483号",
+    "location": {
+      "lat": 31.307122,
+      "lng": 121.511795
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 70,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "本帮菜",
+      "人多拥挤",
+      "地铁方便",
+      "夜宵",
+      "小众",
+      "素食友好"
+    ],
+    "highlights": [
+      "可看江景",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0074",
+    "name": "里弄市集杨浦·精选馆",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "杨浦",
+    "sub_area": "五角场",
+    "address": "上海市杨浦区五角场片区淞沪路543号",
+    "location": {
+      "lat": 31.290552,
+      "lng": 121.513406
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 221,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "逛街",
+      "停车方便",
+      "品牌集合",
+      "室内好逛",
+      "少排队",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "品牌丰富",
+      "雨天友好"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0075",
+    "name": "杨浦五角场·老码头展馆",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "杨浦",
+    "sub_area": "五角场",
+    "address": "上海市杨浦区五角场片区大学路517号",
+    "location": {
+      "lat": 31.290304,
+      "lng": 121.514571
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 39,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜景",
+      "亲子友好",
+      "免费",
+      "少排队",
+      "拍照出片",
+      "文化地标",
+      "江边散步",
+      "需要预约"
+    ],
+    "highlights": [
+      "步行友好",
+      "视野开阔"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0076",
+    "name": "杨浦·青团茶室·新店",
+    "category": "餐饮",
+    "sub_category": "美食",
+    "district": "杨浦",
+    "sub_area": "大学路",
+    "address": "上海市杨浦区大学路片区淞沪路590号",
+    "location": {
+      "lat": 31.310382,
+      "lng": 121.508306
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 187,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "美食",
+      "小众",
+      "少排队",
+      "性价比高",
+      "排队稳定"
+    ],
+    "highlights": [
+      "可看江景",
+      "套餐划算",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0077",
+    "name": "杨浦·奥莱天地·旗舰馆",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "杨浦",
+    "sub_area": "大学路",
+    "address": "上海市杨浦区大学路片区淞沪路599号",
+    "location": {
+      "lat": 31.309193,
+      "lng": 121.507186
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 192,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "伴手礼",
+      "亲子友好",
+      "价格刺客",
+      "地铁方便",
+      "潮流买手店"
+    ],
+    "highlights": [
+      "适合买礼物",
+      "餐饮选择多"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0078",
+    "name": "杨浦大学路·沉浸剧场",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "杨浦",
+    "sub_area": "大学路",
+    "address": "上海市杨浦区大学路片区淞沪路623号",
+    "location": {
+      "lat": 31.308585,
+      "lng": 121.503908
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 159,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "手作体验",
+      "沉浸体验",
+      "适合情侣",
+      "音乐现场"
+    ],
+    "highlights": [
+      "氛围热闹",
+      "雨天稳定"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0079",
+    "name": "杨浦·桂香里·社区店",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "杨浦",
+    "sub_area": "杨浦滨江",
+    "address": "上海市杨浦区杨浦滨江片区大学路598号",
+    "location": {
+      "lat": 31.268058,
+      "lng": 121.543354
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 250,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "轻晚餐",
+      "人多拥挤",
+      "咖啡甜品",
+      "夜宵",
+      "宠物友好",
+      "素食友好",
+      "适合约会"
+    ],
+    "highlights": [
+      "可看江景",
+      "套餐划算",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0080",
+    "name": "杨浦·滨江商场·南区",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "杨浦",
+    "sub_area": "杨浦滨江",
+    "address": "上海市杨浦区杨浦滨江片区控江路616号",
+    "location": {
+      "lat": 31.264016,
+      "lng": 121.545878
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 259,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "市集",
+      "人多拥挤",
+      "品牌集合",
+      "地铁方便",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0081",
+    "name": "公共阅读馆杨浦·公共客厅",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "杨浦",
+    "sub_area": "杨浦滨江",
+    "address": "上海市杨浦区杨浦滨江片区控江路646号",
+    "location": {
+      "lat": 31.277178,
+      "lng": 121.541102
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 89,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "美术馆",
+      "亲子友好",
+      "人文气质",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "建筑有特色"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.4
+  },
+  {
+    "poi_id": "P_0082",
+    "name": "杨浦黄兴公园·梧桐小馆",
+    "category": "餐饮",
+    "sub_category": "美食",
+    "district": "杨浦",
+    "sub_area": "黄兴公园",
+    "address": "上海市杨浦区黄兴公园片区杨树浦路639号",
+    "location": {
+      "lat": 31.290548,
+      "lng": 121.542161
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 155,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "美食",
+      "亲子友好",
+      "价格刺客",
+      "排队稳定",
+      "素食友好"
+    ],
+    "highlights": [
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 3.4
+  },
+  {
+    "poi_id": "P_0083",
+    "name": "杨浦黄兴公园·社区Mall",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "杨浦",
+    "sub_area": "黄兴公园",
+    "address": "上海市杨浦区黄兴公园片区控江路666号",
+    "location": {
+      "lat": 31.295396,
+      "lng": 121.531191
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 175,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "伴手礼",
+      "亲子友好",
+      "人多拥挤",
+      "停车方便",
+      "室内好逛",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.2
+  },
+  {
+    "poi_id": "P_0084",
+    "name": "黄兴公园夜跑公园·体验馆",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "杨浦",
+    "sub_area": "黄兴公园",
+    "address": "上海市杨浦区黄兴公园片区国定路693号",
+    "location": {
+      "lat": 31.291897,
+      "lng": 121.525201
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 111,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜跑",
+      "少排队",
+      "户外",
+      "江边散步",
+      "雨天可去",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0085",
+    "name": "新江湾城沪味食社·江景店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "杨浦",
+    "sub_area": "新江湾城",
+    "address": "上海市杨浦区新江湾城片区控江路709号",
+    "location": {
+      "lat": 31.320902,
+      "lng": 121.51444
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 186,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "本帮菜",
+      "价格刺客",
+      "咖啡甜品",
+      "宠物友好",
+      "小众",
+      "江景",
+      "适合约会"
+    ],
+    "highlights": [
+      "可看江景",
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 1,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0086",
+    "name": "杨浦·奥莱天地",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "杨浦",
+    "sub_area": "新江湾城",
+    "address": "上海市杨浦区新江湾城片区淞沪路741号",
+    "location": {
+      "lat": 31.319869,
+      "lng": 121.519111
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 145,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "市集",
+      "亲子友好",
+      "人多拥挤",
+      "价格刺客",
+      "室内好逛",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0087",
+    "name": "城市观景台杨浦·东区",
+    "category": "景点",
+    "sub_category": "历史街区",
+    "district": "杨浦",
+    "sub_area": "新江湾城",
+    "address": "上海市杨浦区新江湾城片区控江路777号",
+    "location": {
+      "lat": 31.320209,
+      "lng": 121.510983
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 38,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "历史街区",
+      "低强度步行",
+      "城市漫步",
+      "夜景",
+      "少排队",
+      "文化地标",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 4.8
+  },
+  {
+    "poi_id": "P_0088",
+    "name": "陆家嘴桂香里·新店",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "浦东",
+    "sub_area": "陆家嘴",
+    "address": "上海市浦东区陆家嘴片区银城中路792号",
+    "location": {
+      "lat": 31.234861,
+      "lng": 121.501
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 236,
+    "stay_time_min": 55,
+    "recommended_duration_min": 55,
+    "tags": [
+      "轻晚餐",
+      "人多拥挤",
+      "咖啡甜品",
+      "夜宵",
+      "本帮菜",
+      "素食友好",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0089",
+    "name": "浦东·亲子商业街·北座",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "浦东",
+    "sub_area": "陆家嘴",
+    "address": "上海市浦东区陆家嘴片区金科路781号",
+    "location": {
+      "lat": 31.237253,
+      "lng": 121.503119
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 172,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "伴手礼",
+      "亲子友好",
+      "价格刺客",
+      "地铁方便",
+      "潮流买手店",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0090",
+    "name": "浦东陆家嘴·艺术公园",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "浦东",
+    "sub_area": "陆家嘴",
+    "address": "上海市浦东区陆家嘴片区金科路795号",
+    "location": {
+      "lat": 31.238663,
+      "lng": 121.501
+    },
+    "business_hours": "08:30-17:30",
+    "avg_price_rmb": 66,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "公园",
+      "亲子友好",
+      "城市漫步",
+      "夜景",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0091",
+    "name": "世纪公园海派咖啡·旗舰店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "浦东",
+    "sub_area": "世纪公园",
+    "address": "上海市浦东区世纪公园片区银城中路797号",
+    "location": {
+      "lat": 31.216259,
+      "lng": 121.556571
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 207,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜宵",
+      "人多拥挤",
+      "咖啡甜品",
+      "排队稳定",
+      "素食友好",
+      "适合约会",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.4
+  },
+  {
+    "poi_id": "P_0092",
+    "name": "浦东·设计师集合店·城市店",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "浦东",
+    "sub_area": "世纪公园",
+    "address": "上海市浦东区世纪公园片区金科路35号",
+    "location": {
+      "lat": 31.221879,
+      "lng": 121.556383
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 284,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "商场",
+      "品牌集合",
+      "地铁方便",
+      "室内好逛",
+      "少排队",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "餐饮选择多"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0093",
+    "name": "浦东·陶艺实验室·主题馆",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "浦东",
+    "sub_area": "世纪公园",
+    "address": "上海市浦东区世纪公园片区世纪大道65号",
+    "location": {
+      "lat": 31.211865,
+      "lng": 121.545862
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 144,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "游玩",
+      "人多拥挤",
+      "地铁方便",
+      "朋友聚会",
+      "雨天可去"
+    ],
+    "highlights": [
+      "互动强",
+      "夜间可去",
+      "氛围热闹",
+      "雨天稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0094",
+    "name": "浦东金桥·桂香里",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "浦东",
+    "sub_area": "金桥",
+    "address": "上海市浦东区金桥片区世纪大道92号",
+    "location": {
+      "lat": 31.246293,
+      "lng": 121.581675
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 85,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "本帮菜",
+      "亲子友好",
+      "人多拥挤",
+      "小众",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "步行友好",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0095",
+    "name": "浦东·买手街区·南区",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "浦东",
+    "sub_area": "金桥",
+    "address": "上海市浦东区金桥片区银城中路127号",
+    "location": {
+      "lat": 31.249193,
+      "lng": 121.587109
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 142,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "商场",
+      "人多拥挤",
+      "品牌集合",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0096",
+    "name": "金桥海派文化站·公共客厅",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "浦东",
+    "sub_area": "金桥",
+    "address": "上海市浦东区金桥片区世纪大道104号",
+    "location": {
+      "lat": 31.243077,
+      "lng": 121.597277
+    },
+    "business_hours": "09:00-17:00",
+    "avg_price_rmb": 36,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "美术馆",
+      "小众",
+      "少排队",
+      "展览",
+      "拍照出片"
+    ],
+    "highlights": [
+      "内容密度高",
+      "展陈清晰",
+      "适合亲子学习"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0097",
+    "name": "张江弄堂面馆",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "浦东",
+    "sub_area": "张江",
+    "address": "上海市浦东区张江片区银城中路130号",
+    "location": {
+      "lat": 31.198562,
+      "lng": 121.596469
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 73,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜宵",
+      "人多拥挤",
+      "价格刺客",
+      "地铁方便",
+      "江景",
+      "素食友好",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0098",
+    "name": "设计师集合店浦东·旗舰馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "浦东",
+    "sub_area": "张江",
+    "address": "上海市浦东区张江片区金科路138号",
+    "location": {
+      "lat": 31.206538,
+      "lng": 121.588406
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 320,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "亲子友好",
+      "人多拥挤",
+      "伴手礼",
+      "品牌集合",
+      "地铁方便",
+      "潮流买手店",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0099",
+    "name": "夜跑公园浦东·夜跑线",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "浦东",
+    "sub_area": "张江",
+    "address": "上海市浦东区张江片区世纪大道178号",
+    "location": {
+      "lat": 31.206172,
+      "lng": 121.589814
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 20,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "健身",
+      "低强度步行",
+      "地铁方便",
+      "少排队",
+      "户外",
+      "新手友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0100",
+    "name": "闵行七宝·海派咖啡",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "闵行",
+    "sub_area": "七宝",
+    "address": "上海市闵行区七宝片区沪闵路210号",
+    "location": {
+      "lat": 31.157456,
+      "lng": 121.356817
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 40,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "轻晚餐",
+      "价格刺客",
+      "排队稳定",
+      "本帮菜",
+      "素食友好"
+    ],
+    "highlights": [
+      "套餐划算",
+      "适合聊天"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0101",
+    "name": "七宝买手街区",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "闵行",
+    "sub_area": "七宝",
+    "address": "上海市闵行区七宝片区沪闵路225号",
+    "location": {
+      "lat": 31.160968,
+      "lng": 121.357
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 251,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "伴手礼",
+      "停车方便",
+      "品牌集合",
+      "地铁方便",
+      "室内好逛",
+      "少排队",
+      "潮流买手店",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0102",
+    "name": "老码头展馆闵行·西岸",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "闵行",
+    "sub_area": "七宝",
+    "address": "上海市闵行区七宝片区七莘路250号",
+    "location": {
+      "lat": 31.157283,
+      "lng": 121.359576
+    },
+    "business_hours": "18:00-23:00",
+    "avg_price_rmb": 9,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "滨江",
+      "低强度步行",
+      "免费",
+      "历史建筑",
+      "江边散步"
+    ],
+    "highlights": [
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0103",
+    "name": "莘庄青团茶室·旗舰店",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "闵行",
+    "sub_area": "莘庄",
+    "address": "上海市闵行区莘庄片区七莘路237号",
+    "location": {
+      "lat": 31.117909,
+      "lng": 121.384559
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 71,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "咖啡甜品",
+      "夜宵",
+      "小众",
+      "性价比高",
+      "排队稳定",
+      "素食友好",
+      "适合约会"
+    ],
+    "highlights": [
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0104",
+    "name": "闵行莘庄·亲子商业街",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "闵行",
+    "sub_area": "莘庄",
+    "address": "上海市闵行区莘庄片区沪闵路275号",
+    "location": {
+      "lat": 31.10818,
+      "lng": 121.380583
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 121,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "伴手礼",
+      "价格刺客",
+      "停车方便",
+      "少排队"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0105",
+    "name": "光影体验馆闵行",
+    "category": "娱乐",
+    "sub_category": "沉浸体验",
+    "district": "闵行",
+    "sub_area": "莘庄",
+    "address": "上海市闵行区莘庄片区沪闵路268号",
+    "location": {
+      "lat": 31.109466,
+      "lng": 121.387976
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 210,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "沉浸体验",
+      "夜生活",
+      "解压",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "夜间可去",
+      "适合团建"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0106",
+    "name": "虹桥商务区梧桐小馆·社区店",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "闵行",
+    "sub_area": "虹桥商务区",
+    "address": "上海市闵行区虹桥商务区片区沪闵路304号",
+    "location": {
+      "lat": 31.150275,
+      "lng": 121.329862
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 156,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "轻晚餐",
+      "人多拥挤",
+      "夜宵",
+      "小众",
+      "性价比高",
+      "本帮菜",
+      "江景"
+    ],
+    "highlights": [
+      "可看江景",
+      "套餐划算",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 5,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0107",
+    "name": "闵行·生活广场·精选馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "闵行",
+    "sub_area": "虹桥商务区",
+    "address": "上海市闵行区虹桥商务区片区七莘路285号",
+    "location": {
+      "lat": 31.151215,
+      "lng": 121.345018
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 152,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "人多拥挤",
+      "伴手礼",
+      "潮流买手店",
+      "设计感强",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0108",
+    "name": "闵行·公共阅读馆·策展空间",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "闵行",
+    "sub_area": "虹桥商务区",
+    "address": "上海市闵行区虹桥商务区片区七莘路324号",
+    "location": {
+      "lat": 31.154378,
+      "lng": 121.331365
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 122,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "美术馆",
+      "亲子友好",
+      "安静",
+      "展览",
+      "拍照出片"
+    ],
+    "highlights": [
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "步行友好",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0109",
+    "name": "闵行·江畔烤肉·社区店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "闵行",
+    "sub_area": "颛桥",
+    "address": "上海市闵行区颛桥片区沪闵路355号",
+    "location": {
+      "lat": 31.074411,
+      "lng": 121.39275
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 113,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "排队稳定",
+      "江景",
+      "素食友好",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "套餐划算"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0110",
+    "name": "百货公馆闵行·旗舰馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "闵行",
+    "sub_area": "颛桥",
+    "address": "上海市闵行区颛桥片区沪闵路353号",
+    "location": {
+      "lat": 31.071148,
+      "lng": 121.411568
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 214,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "买手店",
+      "亲子友好",
+      "伴手礼",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0111",
+    "name": "颛桥攀岩馆·夜跑线",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "闵行",
+    "sub_area": "颛桥",
+    "address": "上海市闵行区颛桥片区申长路392号",
+    "location": {
+      "lat": 31.074384,
+      "lng": 121.403531
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 38,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜跑",
+      "亲子友好",
+      "江边散步",
+      "淋浴方便",
+      "雨天可去",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "路线开阔"
+    ],
+    "crowd_level": 1,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0112",
+    "name": "顾村梧桐小馆·新店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "宝山",
+    "sub_area": "顾村",
+    "address": "上海市宝山区顾村片区沪太路391号",
+    "location": {
+      "lat": 31.344252,
+      "lng": 121.380623
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 172,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "本帮菜",
+      "亲子友好",
+      "价格刺客",
+      "排队稳定"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "招牌菜稳定",
+      "深夜营业"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0113",
+    "name": "百货公馆宝山·北座",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "宝山",
+    "sub_area": "顾村",
+    "address": "上海市宝山区顾村片区宝杨路415号",
+    "location": {
+      "lat": 31.337285,
+      "lng": 121.378914
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 297,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "市集",
+      "人多拥挤",
+      "价格刺客",
+      "伴手礼",
+      "地铁方便",
+      "设计感强",
+      "雨天可去"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0114",
+    "name": "老码头展馆宝山·东区",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "宝山",
+    "sub_area": "顾村",
+    "address": "上海市宝山区顾村片区水产路410号",
+    "location": {
+      "lat": 31.340738,
+      "lng": 121.387637
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 80,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "滨江",
+      "夜景",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "夜景好看",
+      "步行友好",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0115",
+    "name": "海派咖啡宝山",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "宝山",
+    "sub_area": "淞宝",
+    "address": "上海市宝山区淞宝片区蕰川路424号",
+    "location": {
+      "lat": 31.395046,
+      "lng": 121.493566
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 88,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "宠物友好",
+      "小众",
+      "少排队",
+      "排队稳定",
+      "本帮菜"
+    ],
+    "highlights": [
+      "可看江景",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.5
+  },
+  {
+    "poi_id": "P_0116",
+    "name": "生活广场宝山",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "宝山",
+    "sub_area": "淞宝",
+    "address": "上海市宝山区淞宝片区宝杨路469号",
+    "location": {
+      "lat": 31.380263,
+      "lng": 121.484235
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 217,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "市集",
+      "品牌集合",
+      "地铁方便",
+      "潮流买手店"
+    ],
+    "highlights": [
+      "适合买礼物",
+      "餐饮选择多"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0117",
+    "name": "宝山·Livehouse",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "宝山",
+    "sub_area": "淞宝",
+    "address": "上海市宝山区淞宝片区水产路459号",
+    "location": {
+      "lat": 31.390019,
+      "lng": 121.504647
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 148,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "游玩",
+      "夜生活",
+      "新手友好",
+      "朋友聚会",
+      "适合情侣",
+      "雨天可去"
+    ],
+    "highlights": [
+      "互动强",
+      "内容新鲜",
+      "雨天稳定"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0118",
+    "name": "宝山·青团茶室",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "宝山",
+    "sub_area": "大场",
+    "address": "上海市宝山区大场片区蕰川路474号",
+    "location": {
+      "lat": 31.318891,
+      "lng": 121.409347
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 171,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "咖啡甜品",
+      "价格刺客",
+      "夜宵",
+      "小众",
+      "江景"
+    ],
+    "highlights": [
+      "可看江景",
+      "适合聊天"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0119",
+    "name": "潮流中心宝山·南区",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "宝山",
+    "sub_area": "大场",
+    "address": "上海市宝山区大场片区宝杨路542号",
+    "location": {
+      "lat": 31.326683,
+      "lng": 121.41245
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 189,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "市集",
+      "价格刺客",
+      "室内好逛",
+      "少排队",
+      "设计感强"
+    ],
+    "highlights": [
+      "动线清晰",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0120",
+    "name": "宝山·城市书房·实验馆",
+    "category": "文化",
+    "sub_category": "人文空间",
+    "district": "宝山",
+    "sub_area": "大场",
+    "address": "上海市宝山区大场片区蕰川路522号",
+    "location": {
+      "lat": 31.322051,
+      "lng": 121.410204
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 133,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "人文空间",
+      "亲子友好",
+      "展览",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0121",
+    "name": "宝山·白玉兰小馆·社区店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "宝山",
+    "sub_area": "共康",
+    "address": "上海市宝山区共康片区沪太路535号",
+    "location": {
+      "lat": 31.326414,
+      "lng": 121.433803
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 53,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜宵",
+      "人多拥挤",
+      "排队稳定",
+      "本帮菜",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "适合聊天"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0122",
+    "name": "宝山·奥莱天地·精选馆",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "宝山",
+    "sub_area": "共康",
+    "address": "上海市宝山区共康片区沪太路580号",
+    "location": {
+      "lat": 31.32644,
+      "lng": 121.445249
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 209,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "伴手礼",
+      "潮流买手店",
+      "雨天可去"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0123",
+    "name": "水岸健走线宝山",
+    "category": "运动",
+    "sub_category": "球类",
+    "district": "宝山",
+    "sub_area": "共康",
+    "address": "上海市宝山区共康片区蕰川路591号",
+    "location": {
+      "lat": 31.325279,
+      "lng": 121.44517
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 113,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "球类",
+      "人少",
+      "低强度步行",
+      "夜跑",
+      "需要预约"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "设备新",
+      "适合轻运动"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0124",
+    "name": "松江·江畔烤肉·社区店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "松江",
+    "sub_area": "松江大学城",
+    "address": "上海市松江区松江大学城片区辰花路596号",
+    "location": {
+      "lat": 31.051487,
+      "lng": 121.212272
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 63,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜宵",
+      "宠物友好",
+      "小众",
+      "少排队",
+      "适合约会",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0125",
+    "name": "松江·社区Mall·旗舰馆",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "松江",
+    "sub_area": "松江大学城",
+    "address": "上海市松江区松江大学城片区辰花路644号",
+    "location": {
+      "lat": 31.043468,
+      "lng": 121.206174
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 89,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "逛街",
+      "亲子友好",
+      "品牌集合",
+      "地铁方便"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0126",
+    "name": "松江大学城滨江步道·东区",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "松江",
+    "sub_area": "松江大学城",
+    "address": "上海市松江区松江大学城片区广富林路614号",
+    "location": {
+      "lat": 31.045613,
+      "lng": 121.213031
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 62,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "滨江",
+      "低强度步行",
+      "免费",
+      "城市漫步",
+      "夜景",
+      "文化地标",
+      "雨天可去"
+    ],
+    "highlights": [
+      "夜景好看",
+      "步行友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0127",
+    "name": "松江·青团茶室·新店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "松江",
+    "sub_area": "佘山",
+    "address": "上海市松江区佘山片区辰花路656号",
+    "location": {
+      "lat": 31.093708,
+      "lng": 121.198458
+    },
+    "business_hours": "07:30-14:00",
+    "avg_price_rmb": 180,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "小众",
+      "本帮菜",
+      "需要预约"
+    ],
+    "highlights": [
+      "可看江景",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0128",
+    "name": "松江佘山·设计师集合店",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "松江",
+    "sub_area": "佘山",
+    "address": "上海市松江区佘山片区文汇路657号",
+    "location": {
+      "lat": 31.096469,
+      "lng": 121.198212
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 190,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "人多拥挤",
+      "伴手礼",
+      "室内好逛"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "品牌丰富",
+      "适合买礼物"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0129",
+    "name": "沉浸剧场松江·青年空间",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "松江",
+    "sub_area": "佘山",
+    "address": "上海市松江区佘山片区广富林路668号",
+    "location": {
+      "lat": 31.098869,
+      "lng": 121.196527
+    },
+    "business_hours": "12:00-23:00",
+    "avg_price_rmb": 258,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "夜生活",
+      "互动强",
+      "价格刺客",
+      "少排队",
+      "朋友聚会",
+      "适合情侣"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "雨天稳定"
+    ],
+    "crowd_level": 1,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0130",
+    "name": "桂香里松江·旗舰店",
+    "category": "餐饮",
+    "sub_category": "咖啡甜品",
+    "district": "松江",
+    "sub_area": "泰晤士小镇",
+    "address": "上海市松江区泰晤士小镇片区文汇路718号",
+    "location": {
+      "lat": 31.033382,
+      "lng": 121.20124
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 102,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "咖啡甜品",
+      "性价比高",
+      "排队稳定",
+      "素食友好",
+      "适合约会"
+    ],
+    "highlights": [
+      "招牌菜稳定",
+      "深夜营业",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0131",
+    "name": "生活广场松江",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "松江",
+    "sub_area": "泰晤士小镇",
+    "address": "上海市松江区泰晤士小镇片区辰花路728号",
+    "location": {
+      "lat": 31.034787,
+      "lng": 121.187218
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 174,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "逛街",
+      "亲子友好",
+      "人多拥挤",
+      "停车方便",
+      "室内好逛",
+      "设计感强"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "品牌丰富"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0132",
+    "name": "松江·城市书房·夜间展",
+    "category": "文化",
+    "sub_category": "书店",
+    "district": "松江",
+    "sub_area": "泰晤士小镇",
+    "address": "上海市松江区泰晤士小镇片区人民北路741号",
+    "location": {
+      "lat": 31.035062,
+      "lng": 121.196791
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 104,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "书店",
+      "亲子友好",
+      "小众",
+      "少排队",
+      "建筑可看",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "展陈清晰",
+      "建筑有特色",
+      "适合亲子学习"
+    ],
+    "crowd_level": 4,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0133",
+    "name": "松江·桂香里·江景店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "松江",
+    "sub_area": "泗泾",
+    "address": "上海市松江区泗泾片区广富林路722号",
+    "location": {
+      "lat": 31.117848,
+      "lng": 121.258341
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 78,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜宵",
+      "价格刺客",
+      "咖啡甜品",
+      "小众",
+      "性价比高",
+      "排队稳定",
+      "本帮菜"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0134",
+    "name": "设计师集合店松江·精选馆",
+    "category": "购物",
+    "sub_category": "市集",
+    "district": "松江",
+    "sub_area": "泗泾",
+    "address": "上海市松江区泗泾片区文汇路797号",
+    "location": {
+      "lat": 31.112384,
+      "lng": 121.252901
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 150,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "市集",
+      "人多拥挤",
+      "价格刺客",
+      "潮流买手店"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "雨天友好"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0135",
+    "name": "泗泾社区运动场·晨练点",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "松江",
+    "sub_area": "泗泾",
+    "address": "上海市松江区泗泾片区人民北路778号",
+    "location": {
+      "lat": 31.107711,
+      "lng": 121.265516
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 138,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "轻运动",
+      "亲子友好",
+      "少排队",
+      "户外",
+      "江边散步",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "适合晨间"
+    ],
+    "crowd_level": 3,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0136",
+    "name": "嘉定新城弄堂面馆·社区店",
+    "category": "餐饮",
+    "sub_category": "美食",
+    "district": "嘉定",
+    "sub_area": "嘉定新城",
+    "address": "上海市嘉定区嘉定新城片区白银路48号",
+    "location": {
+      "lat": 31.329882,
+      "lng": 121.257184
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 253,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "美食",
+      "价格刺客",
+      "夜宵",
+      "需要预约"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "深夜营业"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0137",
+    "name": "嘉定新城设计师集合店·南区",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "嘉定",
+    "sub_area": "嘉定新城",
+    "address": "上海市嘉定区嘉定新城片区白银路64号",
+    "location": {
+      "lat": 31.331648,
+      "lng": 121.262313
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 43,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "买手店",
+      "亲子友好",
+      "伴手礼",
+      "品牌集合",
+      "地铁方便",
+      "室内好逛",
+      "潮流买手店"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "餐饮选择多"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0138",
+    "name": "艺术公园嘉定·东区",
+    "category": "景点",
+    "sub_category": "历史街区",
+    "district": "嘉定",
+    "sub_area": "嘉定新城",
+    "address": "上海市嘉定区嘉定新城片区白银路48号",
+    "location": {
+      "lat": 31.330338,
+      "lng": 121.265275
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 105,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "历史街区",
+      "亲子友好",
+      "历史建筑",
+      "夜景"
+    ],
+    "highlights": [
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0139",
+    "name": "嘉定·弄堂面馆·老街店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "嘉定",
+    "sub_area": "南翔",
+    "address": "上海市嘉定区南翔片区沪宜公路60号",
+    "location": {
+      "lat": 31.294148,
+      "lng": 121.314503
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 170,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "本帮菜",
+      "价格刺客",
+      "宠物友好",
+      "排队稳定",
+      "江景"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.2
+  },
+  {
+    "poi_id": "P_0140",
+    "name": "奥莱天地嘉定·北座",
+    "category": "购物",
+    "sub_category": "伴手礼",
+    "district": "嘉定",
+    "sub_area": "南翔",
+    "address": "上海市嘉定区南翔片区德富路100号",
+    "location": {
+      "lat": 31.292621,
+      "lng": 121.323584
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 66,
+    "stay_time_min": 40,
+    "recommended_duration_min": 40,
+    "tags": [
+      "伴手礼",
+      "人多拥挤",
+      "停车方便",
+      "品牌集合",
+      "室内好逛",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0141",
+    "name": "Livehouse嘉定·主题馆",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "嘉定",
+    "sub_area": "南翔",
+    "address": "上海市嘉定区南翔片区宝安公路92号",
+    "location": {
+      "lat": 31.290688,
+      "lng": 121.303784
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 242,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "手作体验",
+      "人多拥挤",
+      "价格刺客",
+      "朋友聚会",
+      "解压",
+      "适合情侣",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "适合团建",
+      "雨天稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0142",
+    "name": "嘉定安亭·白玉兰小馆",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "嘉定",
+    "sub_area": "安亭",
+    "address": "上海市嘉定区安亭片区白银路104号",
+    "location": {
+      "lat": 31.28855,
+      "lng": 121.210278
+    },
+    "business_hours": "17:00-23:30",
+    "avg_price_rmb": 129,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "排队稳定",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "深夜营业"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0143",
+    "name": "嘉定安亭·奥莱天地",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "嘉定",
+    "sub_area": "安亭",
+    "address": "上海市嘉定区安亭片区白银路132号",
+    "location": {
+      "lat": 31.289214,
+      "lng": 121.211299
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 190,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "逛街",
+      "人多拥挤",
+      "品牌集合",
+      "地铁方便"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "品牌丰富",
+      "餐饮选择多"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0144",
+    "name": "嘉定安亭·设计展厅",
+    "category": "文化",
+    "sub_category": "人文空间",
+    "district": "嘉定",
+    "sub_area": "安亭",
+    "address": "上海市嘉定区安亭片区宝安公路155号",
+    "location": {
+      "lat": 31.297484,
+      "lng": 121.202131
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 113,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "人文空间",
+      "书店",
+      "建筑可看",
+      "讲解友好",
+      "雨天可去"
+    ],
+    "highlights": [
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0145",
+    "name": "州桥白玉兰小馆·新店",
+    "category": "餐饮",
+    "sub_category": "夜宵",
+    "district": "嘉定",
+    "sub_area": "州桥",
+    "address": "上海市嘉定区州桥片区德富路158号",
+    "location": {
+      "lat": 31.388091,
+      "lng": 121.253459
+    },
+    "business_hours": "17:30-23:30",
+    "avg_price_rmb": 124,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜宵",
+      "亲子友好",
+      "咖啡甜品",
+      "宠物友好"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "套餐划算",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0146",
+    "name": "嘉定州桥·买手街区",
+    "category": "购物",
+    "sub_category": "商场",
+    "district": "嘉定",
+    "sub_area": "州桥",
+    "address": "上海市嘉定区州桥片区德富路186号",
+    "location": {
+      "lat": 31.391494,
+      "lng": 121.255861
+    },
+    "business_hours": "10:00-21:30",
+    "avg_price_rmb": 283,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "商场",
+      "亲子友好",
+      "价格刺客",
+      "地铁方便",
+      "设计感强",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "可逛可吃",
+      "品牌丰富",
+      "雨天友好",
+      "餐饮选择多"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0147",
+    "name": "嘉定·攀岩馆·社区店",
+    "category": "运动",
+    "sub_category": "球类",
+    "district": "嘉定",
+    "sub_area": "州桥",
+    "address": "上海市嘉定区州桥片区德富路231号",
+    "location": {
+      "lat": 31.380691,
+      "lng": 121.240146
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 180,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "球类",
+      "低强度步行",
+      "少排队",
+      "户外",
+      "新手友好",
+      "雨天可去",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "设备新",
+      "路线开阔",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0148",
+    "name": "亲水广场黄浦·慢行段",
+    "category": "景点",
+    "sub_category": "城市漫步",
+    "district": "黄浦",
+    "sub_area": "外滩",
+    "address": "上海市黄浦区外滩片区南京东路230号",
+    "location": {
+      "lat": 31.233797,
+      "lng": 121.503276
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 24,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "城市漫步",
+      "低强度步行",
+      "免费",
+      "地铁方便",
+      "少排队",
+      "文化地标",
+      "江边散步",
+      "雨天可去"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "步行友好"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0149",
+    "name": "黄浦·脱口秀剧场",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "黄浦",
+    "sub_area": "人民广场",
+    "address": "上海市黄浦区人民广场片区中山东二路227号",
+    "location": {
+      "lat": 31.220552,
+      "lng": 121.463
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 80,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "游玩",
+      "少排队",
+      "新手友好",
+      "解压",
+      "音乐现场"
+    ],
+    "highlights": [
+      "夜间可去",
+      "氛围热闹",
+      "雨天稳定"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0150",
+    "name": "黄浦·当代艺术馆·实验馆",
+    "category": "文化",
+    "sub_category": "书店",
+    "district": "黄浦",
+    "sub_area": "新天地",
+    "address": "上海市黄浦区新天地片区淮海中路239号",
+    "location": {
+      "lat": 31.226314,
+      "lng": 121.475587
+    },
+    "business_hours": "09:00-17:00",
+    "avg_price_rmb": 63,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "书店",
+      "亲子友好",
+      "人文气质",
+      "少排队",
+      "展览",
+      "建筑可看",
+      "讲解友好"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0151",
+    "name": "豫园轻健身房·社区店",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "黄浦",
+    "sub_area": "豫园",
+    "address": "上海市黄浦区豫园片区淮海中路259号",
+    "location": {
+      "lat": 31.222153,
+      "lng": 121.493664
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 85,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "健身",
+      "亲子友好",
+      "人少",
+      "夜跑",
+      "少排队",
+      "淋浴方便",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "适合晨间"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0152",
+    "name": "梧桐庭院静安·城市更新点",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "静安",
+    "sub_area": "南京西路",
+    "address": "上海市静安区南京西路片区北京西路321号",
+    "location": {
+      "lat": 31.227954,
+      "lng": 121.462457
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 55,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "公园",
+      "人多拥挤",
+      "城市漫步",
+      "夜景",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "步行友好",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0153",
+    "name": "静安·桌游社·主题馆",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "静安",
+    "sub_area": "静安寺",
+    "address": "上海市静安区静安寺片区愚园路321号",
+    "location": {
+      "lat": 31.221,
+      "lng": 121.447214
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 197,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜生活",
+      "互动强",
+      "价格刺客",
+      "少排队",
+      "朋友聚会",
+      "沉浸体验",
+      "雨天可去"
+    ],
+    "highlights": [
+      "互动强",
+      "内容新鲜",
+      "适合团建"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0154",
+    "name": "大宁当代艺术馆·实验馆",
+    "category": "文化",
+    "sub_category": "影像空间",
+    "district": "静安",
+    "sub_area": "大宁",
+    "address": "上海市静安区大宁片区北京西路348号",
+    "location": {
+      "lat": 31.255679,
+      "lng": 121.442813
+    },
+    "business_hours": "13:00-22:00",
+    "avg_price_rmb": 40,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "影像空间",
+      "地铁方便",
+      "安静",
+      "展览",
+      "建筑可看",
+      "雨天可去"
+    ],
+    "highlights": [
+      "内容密度高",
+      "展陈清晰"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0155",
+    "name": "苏河湾综合球馆",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "静安",
+    "sub_area": "苏河湾",
+    "address": "上海市静安区苏河湾片区北京西路316号",
+    "location": {
+      "lat": 31.248551,
+      "lng": 121.459129
+    },
+    "business_hours": "06:30-22:00",
+    "avg_price_rmb": 151,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "轻运动",
+      "亲子友好",
+      "夜跑",
+      "江边散步",
+      "雨天可去",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "路线开阔",
+      "适合晨间"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0156",
+    "name": "天台花园徐汇·城市更新点",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "徐汇",
+    "sub_area": "衡山路",
+    "address": "上海市徐汇区衡山路片区天钥桥路377号",
+    "location": {
+      "lat": 31.208002,
+      "lng": 121.461381
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 54,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "公园",
+      "免费",
+      "夜景",
+      "文化地标"
+    ],
+    "highlights": [
+      "夜景好看",
+      "步行友好"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0157",
+    "name": "徐家汇脱口秀剧场·夜场",
+    "category": "娱乐",
+    "sub_category": "演出",
+    "district": "徐汇",
+    "sub_area": "徐家汇",
+    "address": "上海市徐汇区徐家汇片区瑞宁路366号",
+    "location": {
+      "lat": 31.181538,
+      "lng": 121.433236
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 206,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "演出",
+      "互动强",
+      "人多拥挤",
+      "价格刺客",
+      "地铁方便",
+      "新手友好",
+      "音乐现场"
+    ],
+    "highlights": [
+      "互动强",
+      "夜间可去",
+      "适合团建",
+      "雨天稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0158",
+    "name": "西岸建筑档案馆·实验馆",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "徐汇",
+    "sub_area": "西岸",
+    "address": "上海市徐汇区西岸片区瑞宁路387号",
+    "location": {
+      "lat": 31.177555,
+      "lng": 121.46833
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 132,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "展览",
+      "书店",
+      "地铁方便",
+      "少排队",
+      "拍照出片",
+      "讲解友好"
+    ],
+    "highlights": [
+      "安静好坐",
+      "建筑有特色"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0159",
+    "name": "徐汇龙华·滨江跑步站",
+    "category": "运动",
+    "sub_category": "球类",
+    "district": "徐汇",
+    "sub_area": "龙华",
+    "address": "上海市徐汇区龙华片区衡山路423号",
+    "location": {
+      "lat": 31.174426,
+      "lng": 121.444699
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 176,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "球类",
+      "低强度步行",
+      "夜跑",
+      "少排队",
+      "新手友好",
+      "江边散步",
+      "淋浴方便",
+      "骑行友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "设备新",
+      "适合晨间"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0160",
+    "name": "长宁虹桥·夜景长廊",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "长宁",
+    "sub_area": "虹桥",
+    "address": "上海市长宁区虹桥片区虹桥路443号",
+    "location": {
+      "lat": 31.192457,
+      "lng": 121.374883
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 120,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "滨江",
+      "低强度步行",
+      "江边散步",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "夜景好看",
+      "步行友好",
+      "视野开阔"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0161",
+    "name": "长宁中山公园·密室工坊",
+    "category": "娱乐",
+    "sub_category": "演出",
+    "district": "长宁",
+    "sub_area": "中山公园",
+    "address": "上海市长宁区中山公园片区新华路465号",
+    "location": {
+      "lat": 31.228075,
+      "lng": 121.408245
+    },
+    "business_hours": "19:00-02:00",
+    "avg_price_rmb": 94,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "演出",
+      "互动强",
+      "少排队",
+      "解压",
+      "雨天可去"
+    ],
+    "highlights": [
+      "夜间可去",
+      "适合团建"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0162",
+    "name": "古北公共阅读馆·公共客厅",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "长宁",
+    "sub_area": "古北",
+    "address": "上海市长宁区古北片区虹桥路471号",
+    "location": {
+      "lat": 31.194232,
+      "lng": 121.404964
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 4,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "展览",
+      "安静",
+      "少排队",
+      "拍照出片",
+      "雨天可去"
+    ],
+    "highlights": [
+      "展陈清晰",
+      "建筑有特色"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0163",
+    "name": "长宁新华路·攀岩馆",
+    "category": "运动",
+    "sub_category": "骑行",
+    "district": "长宁",
+    "sub_area": "新华路",
+    "address": "上海市长宁区新华路片区虹桥路479号",
+    "location": {
+      "lat": 31.204113,
+      "lng": 121.417237
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 133,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "骑行",
+      "低强度步行",
+      "户外",
+      "江边散步",
+      "雨天可去",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0164",
+    "name": "真如亲水广场·西岸",
+    "category": "景点",
+    "sub_category": "历史街区",
+    "district": "普陀",
+    "sub_area": "真如",
+    "address": "上海市普陀区真如片区中山北路518号",
+    "location": {
+      "lat": 31.254034,
+      "lng": 121.391029
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 20,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "历史街区",
+      "低强度步行",
+      "免费",
+      "夜景",
+      "少排队",
+      "拍照出片",
+      "江边散步",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "步行友好",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0165",
+    "name": "普陀环球港·Livehouse",
+    "category": "娱乐",
+    "sub_category": "沉浸体验",
+    "district": "普陀",
+    "sub_area": "环球港",
+    "address": "上海市普陀区环球港片区曹杨路527号",
+    "location": {
+      "lat": 31.236,
+      "lng": 121.419273
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 231,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "沉浸体验",
+      "互动强",
+      "夜生活",
+      "少排队",
+      "适合情侣",
+      "雨天可去",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "夜间可去"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0166",
+    "name": "独立书店普陀·夜间展",
+    "category": "文化",
+    "sub_category": "人文空间",
+    "district": "普陀",
+    "sub_area": "桃浦",
+    "address": "上海市普陀区桃浦片区金沙江路507号",
+    "location": {
+      "lat": 31.283466,
+      "lng": 121.390956
+    },
+    "business_hours": "11:00-21:30",
+    "avg_price_rmb": 4,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "人文空间",
+      "亲子友好",
+      "人文气质",
+      "安静",
+      "展览",
+      "拍照出片"
+    ],
+    "highlights": [
+      "安静好坐",
+      "展陈清晰",
+      "建筑有特色"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0167",
+    "name": "普陀·城市瑜伽房·晨练点",
+    "category": "运动",
+    "sub_category": "骑行",
+    "district": "普陀",
+    "sub_area": "苏州河普陀段",
+    "address": "上海市普陀区苏州河普陀段片区金沙江路523号",
+    "location": {
+      "lat": 31.249229,
+      "lng": 121.442452
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 160,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "骑行",
+      "亲子友好",
+      "低强度步行",
+      "少排队",
+      "新手友好",
+      "江边散步",
+      "淋浴方便",
+      "骑行友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.8
+  },
+  {
+    "poi_id": "P_0168",
+    "name": "虹口·历史街区·夜游线",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "虹口",
+    "sub_area": "鲁迅公园",
+    "address": "上海市虹口区鲁迅公园片区海伦路545号",
+    "location": {
+      "lat": 31.274609,
+      "lng": 121.485417
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 66,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜景",
+      "亲子友好",
+      "人多拥挤",
+      "城市漫步",
+      "文化地标",
+      "江边散步"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0169",
+    "name": "陶艺实验室虹口·实验场",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "虹口",
+    "sub_area": "北外滩",
+    "address": "上海市虹口区北外滩片区东大名路562号",
+    "location": {
+      "lat": 31.246,
+      "lng": 121.494863
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 95,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "游玩",
+      "夜生活",
+      "少排队",
+      "新手友好",
+      "朋友聚会",
+      "沉浸体验",
+      "适合情侣",
+      "雨天可去"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "适合团建"
+    ],
+    "crowd_level": 4,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0170",
+    "name": "虹口·设计展厅·夜间展",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "虹口",
+    "sub_area": "曲阳",
+    "address": "上海市虹口区曲阳片区曲阳路623号",
+    "location": {
+      "lat": 31.285821,
+      "lng": 121.496403
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 24,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "展览",
+      "书店",
+      "安静",
+      "小众",
+      "少排队",
+      "建筑可看",
+      "拍照出片"
+    ],
+    "highlights": [
+      "展陈清晰",
+      "适合慢逛"
+    ],
+    "crowd_level": 1,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0171",
+    "name": "水岸健走线虹口·体验馆",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "虹口",
+    "sub_area": "四川北路",
+    "address": "上海市虹口区四川北路片区海伦路604号",
+    "location": {
+      "lat": 31.26864,
+      "lng": 121.500905
+    },
+    "business_hours": "06:30-22:00",
+    "avg_price_rmb": 37,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜跑",
+      "亲子友好",
+      "人少",
+      "少排队",
+      "江边散步",
+      "雨天可去",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "路线开阔",
+      "适合轻运动"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0172",
+    "name": "爵士酒吧杨浦·二店",
+    "category": "娱乐",
+    "sub_category": "演出",
+    "district": "杨浦",
+    "sub_area": "五角场",
+    "address": "上海市杨浦区五角场片区大学路655号",
+    "location": {
+      "lat": 31.299666,
+      "lng": 121.505432
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 156,
+    "stay_time_min": 110,
+    "recommended_duration_min": 110,
+    "tags": [
+      "演出",
+      "价格刺客",
+      "新手友好",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "氛围热闹",
+      "适合团建"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0173",
+    "name": "当代艺术馆杨浦",
+    "category": "文化",
+    "sub_category": "影像空间",
+    "district": "杨浦",
+    "sub_area": "大学路",
+    "address": "上海市杨浦区大学路片区淞沪路632号",
+    "location": {
+      "lat": 31.312389,
+      "lng": 121.502925
+    },
+    "business_hours": "13:00-22:00",
+    "avg_price_rmb": 149,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "影像空间",
+      "亲子友好",
+      "小众",
+      "少排队",
+      "建筑可看",
+      "拍照出片",
+      "讲解友好",
+      "需要预约"
+    ],
+    "highlights": [
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 1,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0174",
+    "name": "杨浦滨江亲子运动营",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "杨浦",
+    "sub_area": "杨浦滨江",
+    "address": "上海市杨浦区杨浦滨江片区杨树浦路685号",
+    "location": {
+      "lat": 31.275436,
+      "lng": 121.552212
+    },
+    "business_hours": "06:30-22:00",
+    "avg_price_rmb": 54,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "健身",
+      "人少",
+      "地铁方便",
+      "少排队",
+      "户外",
+      "新手友好",
+      "江边散步"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "适合轻运动"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0175",
+    "name": "浦东世纪公园·海派影像馆",
+    "category": "景点",
+    "sub_category": "历史街区",
+    "district": "浦东",
+    "sub_area": "世纪公园",
+    "address": "上海市浦东区世纪公园片区芳甸路679号",
+    "location": {
+      "lat": 31.219395,
+      "lng": 121.55095
+    },
+    "business_hours": "09:00-18:00",
+    "avg_price_rmb": 50,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "历史街区",
+      "低强度步行",
+      "历史建筑",
+      "地铁方便",
+      "少排队",
+      "拍照出片",
+      "雨天可去"
+    ],
+    "highlights": [
+      "夜景好看",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0176",
+    "name": "浦东陆家嘴·桌游社",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "浦东",
+    "sub_area": "陆家嘴",
+    "address": "上海市浦东区陆家嘴片区芳甸路722号",
+    "location": {
+      "lat": 31.231392,
+      "lng": 121.501
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 214,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "手作体验",
+      "人多拥挤",
+      "价格刺客",
+      "解压",
+      "适合情侣",
+      "需要预约"
+    ],
+    "highlights": [
+      "互动强",
+      "夜间可去",
+      "氛围热闹",
+      "适合团建"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0177",
+    "name": "浦东·海派文化站·公共客厅",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "浦东",
+    "sub_area": "张江",
+    "address": "上海市浦东区张江片区芳甸路729号",
+    "location": {
+      "lat": 31.205925,
+      "lng": 121.586654
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 98,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "美术馆",
+      "地铁方便",
+      "安静",
+      "小众",
+      "展览",
+      "建筑可看",
+      "拍照出片",
+      "雨天可去"
+    ],
+    "highlights": [
+      "安静好坐",
+      "建筑有特色"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0178",
+    "name": "浦东金桥·社区运动场",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "浦东",
+    "sub_area": "金桥",
+    "address": "上海市浦东区金桥片区金科路737号",
+    "location": {
+      "lat": 31.246503,
+      "lng": 121.585652
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 20,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "轻运动",
+      "低强度步行",
+      "江边散步",
+      "淋浴方便"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "适合轻运动"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0179",
+    "name": "莘庄滨江步道·东区",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "闵行",
+    "sub_area": "莘庄",
+    "address": "上海市闵行区莘庄片区七莘路730号",
+    "location": {
+      "lat": 31.114476,
+      "lng": 121.374702
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 75,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "滨江",
+      "亲子友好",
+      "文化地标",
+      "雨天可去"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0180",
+    "name": "桌游社闵行·夜场",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "闵行",
+    "sub_area": "七宝",
+    "address": "上海市闵行区七宝片区七莘路790号",
+    "location": {
+      "lat": 31.157122,
+      "lng": 121.353239
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 148,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "夜生活",
+      "互动强",
+      "人多拥挤",
+      "新手友好",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "夜间可去",
+      "适合团建",
+      "雨天稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0181",
+    "name": "颛桥公共阅读馆",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "闵行",
+    "sub_area": "颛桥",
+    "address": "上海市闵行区颛桥片区申长路768号",
+    "location": {
+      "lat": 31.076532,
+      "lng": 121.404932
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 71,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "美术馆",
+      "人文气质",
+      "少排队",
+      "展览",
+      "建筑可看",
+      "拍照出片"
+    ],
+    "highlights": [
+      "展陈清晰",
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0182",
+    "name": "虹桥商务区骑行驿站·晨练点",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "闵行",
+    "sub_area": "虹桥商务区",
+    "address": "上海市闵行区虹桥商务区片区莘松路787号",
+    "location": {
+      "lat": 31.150903,
+      "lng": 121.333812
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 94,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "健身",
+      "人少",
+      "低强度步行",
+      "夜跑",
+      "需要预约",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "路线开阔",
+      "适合晨间"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "步行友好",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0183",
+    "name": "宝山淞宝·艺术公园",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "宝山",
+    "sub_area": "淞宝",
+    "address": "上海市宝山区淞宝片区宝杨路43号",
+    "location": {
+      "lat": 31.39061,
+      "lng": 121.490115
+    },
+    "business_hours": "08:30-17:30",
+    "avg_price_rmb": 58,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "公园",
+      "城市漫步",
+      "少排队",
+      "文化地标",
+      "雨天可去"
+    ],
+    "highlights": [
+      "历史感强",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0184",
+    "name": "顾村Livehouse",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "宝山",
+    "sub_area": "顾村",
+    "address": "上海市宝山区顾村片区沪太路38号",
+    "location": {
+      "lat": 31.338305,
+      "lng": 121.386541
+    },
+    "business_hours": "12:00-23:00",
+    "avg_price_rmb": 130,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "游玩",
+      "价格刺客",
+      "解压",
+      "音乐现场"
+    ],
+    "highlights": [
+      "互动强",
+      "夜间可去",
+      "雨天稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0185",
+    "name": "宝山共康·海派文化站",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "宝山",
+    "sub_area": "共康",
+    "address": "上海市宝山区共康片区水产路49号",
+    "location": {
+      "lat": 31.323665,
+      "lng": 121.443749
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 37,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "展览",
+      "亲子友好",
+      "人文气质",
+      "安静",
+      "拍照出片",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "适合亲子学习"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0186",
+    "name": "亲子运动营宝山·体验馆",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "宝山",
+    "sub_area": "大场",
+    "address": "上海市宝山区大场片区沪太路85号",
+    "location": {
+      "lat": 31.324887,
+      "lng": 121.407629
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 43,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜跑",
+      "人少",
+      "新手友好",
+      "淋浴方便"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0187",
+    "name": "佘山历史街区",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "松江",
+    "sub_area": "佘山",
+    "address": "上海市松江区佘山片区人民北路82号",
+    "location": {
+      "lat": 31.097821,
+      "lng": 121.19918
+    },
+    "business_hours": "17:30-22:30",
+    "avg_price_rmb": 3,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "滨江",
+      "亲子友好",
+      "免费",
+      "历史建筑",
+      "夜景",
+      "需要预约"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "夜景好看",
+      "视野开阔"
+    ],
+    "crowd_level": 3,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 2.9
+  },
+  {
+    "poi_id": "P_0188",
+    "name": "松江松江大学城·光影体验馆",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "松江",
+    "sub_area": "松江大学城",
+    "address": "上海市松江区松江大学城片区辰花路131号",
+    "location": {
+      "lat": 31.043317,
+      "lng": 121.215625
+    },
+    "business_hours": "12:00-23:00",
+    "avg_price_rmb": 115,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "游玩",
+      "人多拥挤",
+      "夜生活",
+      "需要预约"
+    ],
+    "highlights": [
+      "夜间可去",
+      "雨天稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0189",
+    "name": "泗泾设计展厅·公共客厅",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "松江",
+    "sub_area": "泗泾",
+    "address": "上海市松江区泗泾片区广富林路122号",
+    "location": {
+      "lat": 31.119,
+      "lng": 121.256882
+    },
+    "business_hours": "13:00-22:00",
+    "avg_price_rmb": 133,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "美术馆",
+      "书店",
+      "亲子友好",
+      "人文气质",
+      "少排队",
+      "展览",
+      "建筑可看",
+      "拍照出片"
+    ],
+    "highlights": [
+      "内容密度高",
+      "建筑有特色",
+      "适合亲子学习"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0190",
+    "name": "松江·滨江跑步站·晨练点",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "松江",
+    "sub_area": "泰晤士小镇",
+    "address": "上海市松江区泰晤士小镇片区辰花路165号",
+    "location": {
+      "lat": 31.034402,
+      "lng": 121.201553
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 131,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "轻运动",
+      "亲子友好",
+      "低强度步行",
+      "少排队",
+      "新手友好",
+      "江边散步",
+      "骑行友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "活动强度可控",
+      "设备新",
+      "适合晨间"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.0
+  },
+  {
+    "poi_id": "P_0191",
+    "name": "嘉定南翔·艺术公园",
+    "category": "景点",
+    "sub_category": "城市漫步",
+    "district": "嘉定",
+    "sub_area": "南翔",
+    "address": "上海市嘉定区南翔片区宝安公路191号",
+    "location": {
+      "lat": 31.298341,
+      "lng": 121.307433
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 62,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "城市漫步",
+      "亲子友好",
+      "免费",
+      "少排队",
+      "文化地标",
+      "江边散步",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "夜景好看",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0192",
+    "name": "嘉定·脱口秀剧场·夜场",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "嘉定",
+    "sub_area": "嘉定新城",
+    "address": "上海市嘉定区嘉定新城片区德富路200号",
+    "location": {
+      "lat": 31.328093,
+      "lng": 121.259213
+    },
+    "business_hours": "12:00-23:00",
+    "avg_price_rmb": 118,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "手作体验",
+      "互动强",
+      "夜生活",
+      "沉浸体验"
+    ],
+    "highlights": [
+      "夜间可去",
+      "雨天稳定"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0193",
+    "name": "嘉定州桥·公共阅读馆",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "嘉定",
+    "sub_area": "州桥",
+    "address": "上海市嘉定区州桥片区白银路191号",
+    "location": {
+      "lat": 31.381958,
+      "lng": 121.246837
+    },
+    "business_hours": "13:00-22:00",
+    "avg_price_rmb": 68,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "展览",
+      "小众",
+      "少排队",
+      "拍照出片",
+      "雨天可去"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0194",
+    "name": "嘉定安亭·城市瑜伽房",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "嘉定",
+    "sub_area": "安亭",
+    "address": "上海市嘉定区安亭片区沪宜公路209号",
+    "location": {
+      "lat": 31.292846,
+      "lng": 121.217784
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 5,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "健身",
+      "亲子友好",
+      "夜跑",
+      "少排队",
+      "户外",
+      "江边散步",
+      "雨天可去"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "路线开阔",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 3,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0195",
+    "name": "黄浦豫园·海派影像馆",
+    "category": "景点",
+    "sub_category": "城市漫步",
+    "district": "黄浦",
+    "sub_area": "豫园",
+    "address": "上海市黄浦区豫园片区福州路251号",
+    "location": {
+      "lat": 31.23681,
+      "lng": 121.490351
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 54,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "城市漫步",
+      "地铁方便",
+      "夜景",
+      "文化地标",
+      "需要预约"
+    ],
+    "highlights": [
+      "步行友好",
+      "视野开阔"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0196",
+    "name": "陶艺实验室静安·主题馆",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "静安",
+    "sub_area": "苏河湾",
+    "address": "上海市静安区苏河湾片区愚园路286号",
+    "location": {
+      "lat": 31.245832,
+      "lng": 121.457987
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 134,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "手作体验",
+      "夜生活",
+      "新手友好",
+      "朋友聚会",
+      "沉浸体验",
+      "解压",
+      "音乐现场"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "氛围热闹",
+      "适合团建"
+    ],
+    "crowd_level": 1,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0197",
+    "name": "徐汇·公共阅读馆",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "徐汇",
+    "sub_area": "徐家汇",
+    "address": "上海市徐汇区徐家汇片区龙华中路282号",
+    "location": {
+      "lat": 31.188368,
+      "lng": 121.436786
+    },
+    "business_hours": "09:00-17:00",
+    "avg_price_rmb": 81,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "美术馆",
+      "小众",
+      "建筑可看",
+      "讲解友好",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "安静好坐",
+      "建筑有特色",
+      "适合亲子学习"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0198",
+    "name": "骑行驿站长宁·晨练点",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "长宁",
+    "sub_area": "中山公园",
+    "address": "上海市长宁区中山公园片区虹桥路307号",
+    "location": {
+      "lat": 31.223969,
+      "lng": 121.412686
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 55,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜跑",
+      "亲子友好",
+      "人少",
+      "少排队",
+      "户外",
+      "新手友好",
+      "江边散步",
+      "雨天可去"
+    ],
+    "highlights": [
+      "休息区充足",
+      "设备新",
+      "适合晨间",
+      "适合轻运动"
+    ],
+    "crowd_level": 3,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0199",
+    "name": "城市观景台普陀·夜游线",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "普陀",
+    "sub_area": "苏州河普陀段",
+    "address": "上海市普陀区苏州河普陀段片区曹杨路320号",
+    "location": {
+      "lat": 31.242512,
+      "lng": 121.445252
+    },
+    "business_hours": "18:00-23:00",
+    "avg_price_rmb": 88,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "夜景",
+      "亲子友好",
+      "人多拥挤",
+      "拍照出片",
+      "江边散步",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多",
+      "夜景好看",
+      "步行友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0200",
+    "name": "四川北路复古电玩馆",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "虹口",
+    "sub_area": "四川北路",
+    "address": "上海市虹口区四川北路片区曲阳路321号",
+    "location": {
+      "lat": 31.259658,
+      "lng": 121.483751
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 141,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "游玩",
+      "新手友好",
+      "解压",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "适合团建"
+    ],
+    "crowd_level": 2,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.7
+  },
+  {
+    "poi_id": "P_0201",
+    "name": "陆家嘴建筑档案馆",
+    "category": "文化",
+    "sub_category": "书店",
+    "district": "浦东",
+    "sub_area": "陆家嘴",
+    "address": "上海市浦东区陆家嘴片区芳甸路333号",
+    "location": {
+      "lat": 31.241944,
+      "lng": 121.510497
+    },
+    "business_hours": "13:00-22:00",
+    "avg_price_rmb": 111,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "书店",
+      "安静",
+      "小众",
+      "少排队",
+      "展览",
+      "建筑可看",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "建筑有特色",
+      "适合慢逛"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0202",
+    "name": "七宝水岸健走线·夜跑线",
+    "category": "运动",
+    "sub_category": "骑行",
+    "district": "闵行",
+    "sub_area": "七宝",
+    "address": "上海市闵行区七宝片区莘松路351号",
+    "location": {
+      "lat": 31.159684,
+      "lng": 121.354775
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 29,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "骑行",
+      "人少",
+      "夜跑",
+      "少排队",
+      "户外",
+      "新手友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "适合晨间"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.6
+  },
+  {
+    "poi_id": "P_0203",
+    "name": "宝山·海派影像馆·西岸",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "宝山",
+    "sub_area": "大场",
+    "address": "上海市宝山区大场片区蕰川路394号",
+    "location": {
+      "lat": 31.314163,
+      "lng": 121.413193
+    },
+    "business_hours": "17:30-22:30",
+    "avg_price_rmb": 30,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "公园",
+      "亲子友好",
+      "人多拥挤",
+      "低强度步行",
+      "免费",
+      "拍照出片",
+      "江边散步"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多",
+      "夜景好看",
+      "视野开阔"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0204",
+    "name": "爵士酒吧松江·青年空间",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "松江",
+    "sub_area": "泰晤士小镇",
+    "address": "上海市松江区泰晤士小镇片区辰花路387号",
+    "location": {
+      "lat": 31.028339,
+      "lng": 121.200934
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 256,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜生活",
+      "人多拥挤",
+      "新手友好",
+      "沉浸体验",
+      "雨天可去",
+      "音乐现场"
+    ],
+    "highlights": [
+      "夜间可去",
+      "雨天稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0205",
+    "name": "嘉定嘉定新城·建筑档案馆",
+    "category": "文化",
+    "sub_category": "展览",
+    "district": "嘉定",
+    "sub_area": "嘉定新城",
+    "address": "上海市嘉定区嘉定新城片区沪宜公路430号",
+    "location": {
+      "lat": 31.33433,
+      "lng": 121.263998
+    },
+    "business_hours": "09:00-17:00",
+    "avg_price_rmb": 142,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "展览",
+      "书店",
+      "亲子友好",
+      "安静",
+      "拍照出片"
+    ],
+    "highlights": [
+      "安静好坐",
+      "适合慢逛"
+    ],
+    "crowd_level": 1,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0206",
+    "name": "黄浦·综合球馆·晨练点",
+    "category": "运动",
+    "sub_category": "轻运动",
+    "district": "黄浦",
+    "sub_area": "人民广场",
+    "address": "上海市黄浦区人民广场片区福州路410号",
+    "location": {
+      "lat": 31.226848,
+      "lng": 121.482919
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 41,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "轻运动",
+      "亲子友好",
+      "低强度步行",
+      "夜跑",
+      "少排队",
+      "江边散步",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "适合晨间"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0207",
+    "name": "静安·夜景长廊·城市更新点",
+    "category": "景点",
+    "sub_category": "历史街区",
+    "district": "静安",
+    "sub_area": "大宁",
+    "address": "上海市静安区大宁片区北京西路453号",
+    "location": {
+      "lat": 31.255568,
+      "lng": 121.429576
+    },
+    "business_hours": "09:00-18:00",
+    "avg_price_rmb": 43,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "历史街区",
+      "亲子友好",
+      "免费",
+      "地铁方便",
+      "夜景",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 8 号线",
+    "rating_hint": 3.2
+  },
+  {
+    "poi_id": "P_0208",
+    "name": "徐汇·光影体验馆·青年空间",
+    "category": "娱乐",
+    "sub_category": "沉浸体验",
+    "district": "徐汇",
+    "sub_area": "龙华",
+    "address": "上海市徐汇区龙华片区天钥桥路446号",
+    "location": {
+      "lat": 31.175822,
+      "lng": 121.448583
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 134,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "沉浸体验",
+      "新手友好",
+      "解压",
+      "雨天可去"
+    ],
+    "highlights": [
+      "内容新鲜",
+      "夜间可去",
+      "雨天稳定"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 3.3
+  },
+  {
+    "poi_id": "P_0209",
+    "name": "当代艺术馆长宁·公共客厅",
+    "category": "文化",
+    "sub_category": "人文空间",
+    "district": "长宁",
+    "sub_area": "虹桥",
+    "address": "上海市长宁区虹桥片区愚园路497号",
+    "location": {
+      "lat": 31.191102,
+      "lng": 121.379243
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 128,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "人文空间",
+      "亲子友好",
+      "人文气质",
+      "安静",
+      "拍照出片",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "内容密度高",
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0210",
+    "name": "夜跑公园普陀·体验馆",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "普陀",
+    "sub_area": "环球港",
+    "address": "上海市普陀区环球港片区光新路476号",
+    "location": {
+      "lat": 31.236,
+      "lng": 121.409873
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 123,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "健身",
+      "人少",
+      "低强度步行",
+      "新手友好",
+      "淋浴方便",
+      "需要预约"
+    ],
+    "highlights": [
+      "休息区充足",
+      "路线开阔",
+      "适合轻运动"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 2.8
+  },
+  {
+    "poi_id": "P_0211",
+    "name": "虹口·城市观景台·慢行段",
+    "category": "景点",
+    "sub_category": "夜景",
+    "district": "虹口",
+    "sub_area": "曲阳",
+    "address": "上海市虹口区曲阳片区东大名路505号",
+    "location": {
+      "lat": 31.281507,
+      "lng": 121.495628
+    },
+    "business_hours": "17:30-22:30",
+    "avg_price_rmb": 41,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜景",
+      "低强度步行",
+      "历史建筑",
+      "城市漫步",
+      "少排队",
+      "江边散步",
+      "雨天可去"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 3,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0212",
+    "name": "浦东金桥·沉浸剧场",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "浦东",
+    "sub_area": "金桥",
+    "address": "上海市浦东区金桥片区金科路545号",
+    "location": {
+      "lat": 31.250215,
+      "lng": 121.577781
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 148,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "游玩",
+      "地铁方便",
+      "夜生活",
+      "沉浸体验",
+      "适合情侣"
+    ],
+    "highlights": [
+      "互动强",
+      "夜间可去",
+      "适合团建",
+      "雨天稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0213",
+    "name": "闵行莘庄·建筑档案馆",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "闵行",
+    "sub_area": "莘庄",
+    "address": "上海市闵行区莘庄片区莘松路568号",
+    "location": {
+      "lat": 31.119127,
+      "lng": 121.381919
+    },
+    "business_hours": "09:00-17:00",
+    "avg_price_rmb": 12,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "美术馆",
+      "书店",
+      "亲子友好",
+      "人文气质",
+      "讲解友好",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "安静好坐",
+      "适合亲子学习"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "步行友好",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0214",
+    "name": "宝山顾村·滨江跑步站",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "宝山",
+    "sub_area": "顾村",
+    "address": "上海市宝山区顾村片区水产路557号",
+    "location": {
+      "lat": 31.346554,
+      "lng": 121.384308
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 1,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "健身",
+      "亲子友好",
+      "少排队",
+      "新手友好",
+      "江边散步",
+      "淋浴方便",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "设备新",
+      "路线开阔",
+      "适合晨间"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.2
+  },
+  {
+    "poi_id": "P_0215",
+    "name": "松江·老码头展馆",
+    "category": "景点",
+    "sub_category": "城市漫步",
+    "district": "松江",
+    "sub_area": "泗泾",
+    "address": "上海市松江区泗泾片区广富林路583号",
+    "location": {
+      "lat": 31.115208,
+      "lng": 121.261465
+    },
+    "business_hours": "18:00-23:00",
+    "avg_price_rmb": 65,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "城市漫步",
+      "低强度步行",
+      "夜景",
+      "拍照出片",
+      "文化地标",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "夜景好看",
+      "步行友好",
+      "适合拍照"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.5
+  },
+  {
+    "poi_id": "P_0216",
+    "name": "城市攀岩馆嘉定·主题馆",
+    "category": "娱乐",
+    "sub_category": "夜生活",
+    "district": "嘉定",
+    "sub_area": "安亭",
+    "address": "上海市嘉定区安亭片区沪宜公路592号",
+    "location": {
+      "lat": 31.288088,
+      "lng": 121.209075
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 239,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "夜生活",
+      "互动强",
+      "沉浸体验",
+      "解压"
+    ],
+    "highlights": [
+      "互动强",
+      "氛围热闹"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.8
+  },
+  {
+    "poi_id": "P_0217",
+    "name": "当代艺术馆黄浦·实验馆",
+    "category": "文化",
+    "sub_category": "人文空间",
+    "district": "黄浦",
+    "sub_area": "外滩",
+    "address": "上海市黄浦区外滩片区南京东路591号",
+    "location": {
+      "lat": 31.236867,
+      "lng": 121.483265
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 45,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "人文空间",
+      "书店",
+      "展览",
+      "拍照出片",
+      "讲解友好"
+    ],
+    "highlights": [
+      "安静好坐",
+      "展陈清晰",
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 2,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.7
+  },
+  {
+    "poi_id": "P_0218",
+    "name": "攀岩馆静安·晨练点",
+    "category": "运动",
+    "sub_category": "夜跑",
+    "district": "静安",
+    "sub_area": "静安寺",
+    "address": "上海市静安区静安寺片区愚园路655号",
+    "location": {
+      "lat": 31.2237,
+      "lng": 121.448121
+    },
+    "business_hours": "10:00-23:00",
+    "avg_price_rmb": 139,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "夜跑",
+      "低强度步行",
+      "江边散步",
+      "淋浴方便",
+      "雨天可去"
+    ],
+    "highlights": [
+      "休息区充足",
+      "适合晨间"
+    ],
+    "crowd_level": 5,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "公交接驳",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0219",
+    "name": "天台花园徐汇·夜游线",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "徐汇",
+    "sub_area": "西岸",
+    "address": "上海市徐汇区西岸片区衡山路674号",
+    "location": {
+      "lat": 31.182752,
+      "lng": 121.466309
+    },
+    "business_hours": "08:30-17:30",
+    "avg_price_rmb": 95,
+    "stay_time_min": 120,
+    "recommended_duration_min": 120,
+    "tags": [
+      "公园",
+      "亲子友好",
+      "低强度步行",
+      "免费",
+      "少排队",
+      "文化地标",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "夜景好看",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 2,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.9
+  },
+  {
+    "poi_id": "P_0220",
+    "name": "新华路光影体验馆·二店",
+    "category": "娱乐",
+    "sub_category": "演出",
+    "district": "长宁",
+    "sub_area": "新华路",
+    "address": "上海市长宁区新华路片区天山路640号",
+    "location": {
+      "lat": 31.20081,
+      "lng": 121.422253
+    },
+    "business_hours": "19:00-02:00",
+    "avg_price_rmb": 144,
+    "stay_time_min": 130,
+    "recommended_duration_min": 130,
+    "tags": [
+      "演出",
+      "互动强",
+      "新手友好",
+      "解压",
+      "雨天可去"
+    ],
+    "highlights": [
+      "互动强",
+      "内容新鲜",
+      "氛围热闹",
+      "雨天稳定"
+    ],
+    "crowd_level": 1,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.1
+  },
+  {
+    "poi_id": "P_0221",
+    "name": "真如当代艺术馆·公共客厅",
+    "category": "文化",
+    "sub_category": "影像空间",
+    "district": "普陀",
+    "sub_area": "真如",
+    "address": "上海市普陀区真如片区光新路703号",
+    "location": {
+      "lat": 31.256299,
+      "lng": 121.397229
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 87,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "影像空间",
+      "亲子友好",
+      "少排队",
+      "展览",
+      "拍照出片",
+      "需要预约"
+    ],
+    "highlights": [
+      "展陈清晰",
+      "建筑有特色"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0222",
+    "name": "亲子运动营虹口·体验馆",
+    "category": "运动",
+    "sub_category": "球类",
+    "district": "虹口",
+    "sub_area": "北外滩",
+    "address": "上海市虹口区北外滩片区东大名路712号",
+    "location": {
+      "lat": 31.253767,
+      "lng": 121.486087
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 155,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "球类",
+      "亲子友好",
+      "人少",
+      "江边散步",
+      "雨天可去",
+      "骑行友好"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "适合晨间"
+    ],
+    "crowd_level": 3,
+    "queue_level": 4,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0223",
+    "name": "杨浦·夜景长廊·城市更新点",
+    "category": "景点",
+    "sub_category": "公园",
+    "district": "杨浦",
+    "sub_area": "黄兴公园",
+    "address": "上海市杨浦区黄兴公园片区控江路727号",
+    "location": {
+      "lat": 31.296913,
+      "lng": 121.546737
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 80,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "公园",
+      "少排队",
+      "拍照出片",
+      "文化地标",
+      "江边散步",
+      "雨天可去",
+      "需要预约"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "夜景好看",
+      "步行友好"
+    ],
+    "crowd_level": 2,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 4 号线",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0224",
+    "name": "闵行虹桥商务区·密室工坊",
+    "category": "娱乐",
+    "sub_category": "手作体验",
+    "district": "闵行",
+    "sub_area": "虹桥商务区",
+    "address": "上海市闵行区虹桥商务区片区申长路710号",
+    "location": {
+      "lat": 31.142658,
+      "lng": 121.333824
+    },
+    "business_hours": "10:00-22:00",
+    "avg_price_rmb": 229,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "手作体验",
+      "互动强",
+      "价格刺客",
+      "新手友好",
+      "适合情侣",
+      "雨天可去",
+      "音乐现场"
+    ],
+    "highlights": [
+      "夜间可去",
+      "适合团建"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 10 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0225",
+    "name": "淞宝独立书店·实验馆",
+    "category": "文化",
+    "sub_category": "人文空间",
+    "district": "宝山",
+    "sub_area": "淞宝",
+    "address": "上海市宝山区淞宝片区宝杨路737号",
+    "location": {
+      "lat": 31.386958,
+      "lng": 121.495391
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 103,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "人文空间",
+      "安静",
+      "小众",
+      "少排队",
+      "建筑可看",
+      "拍照出片",
+      "讲解友好"
+    ],
+    "highlights": [
+      "展陈清晰",
+      "建筑有特色",
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0226",
+    "name": "综合球馆浦东",
+    "category": "运动",
+    "sub_category": "健身",
+    "district": "浦东",
+    "sub_area": "世纪公园",
+    "address": "上海市浦东区世纪公园片区金科路790号",
+    "location": {
+      "lat": 31.216555,
+      "lng": 121.542057
+    },
+    "business_hours": "全天开放",
+    "avg_price_rmb": 76,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "健身",
+      "夜跑",
+      "少排队",
+      "新手友好",
+      "江边散步",
+      "需要预约"
+    ],
+    "highlights": [
+      "活动强度可控",
+      "设备新",
+      "适合晨间"
+    ],
+    "crowd_level": 5,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0227",
+    "name": "州桥城市观景台·西岸",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "嘉定",
+    "sub_area": "州桥",
+    "address": "上海市嘉定区州桥片区沪宜公路760号",
+    "location": {
+      "lat": 31.373965,
+      "lng": 121.250818
+    },
+    "business_hours": "09:00-18:00",
+    "avg_price_rmb": 96,
+    "stay_time_min": 70,
+    "recommended_duration_min": 70,
+    "tags": [
+      "滨江",
+      "亲子友好",
+      "低强度步行",
+      "城市漫步",
+      "少排队",
+      "文化地标"
+    ],
+    "highlights": [
+      "周边咖啡多",
+      "步行友好",
+      "视野开阔",
+      "适合拍照"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 4.0
+  },
+  {
+    "poi_id": "P_0228",
+    "name": "新天地密室工坊·实验场",
+    "category": "娱乐",
+    "sub_category": "游玩",
+    "district": "黄浦",
+    "sub_area": "新天地",
+    "address": "上海市黄浦区新天地片区中山东二路799号",
+    "location": {
+      "lat": 31.215872,
+      "lng": 121.487007
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 72,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "游玩",
+      "人多拥挤",
+      "解压",
+      "适合情侣",
+      "雨天可去",
+      "需要预约",
+      "音乐现场"
+    ],
+    "highlights": [
+      "夜间可去",
+      "氛围热闹",
+      "雨天稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "步行友好",
+    "rating_hint": 3.5
+  },
+  {
+    "poi_id": "P_0229",
+    "name": "松江大学城城市书房·实验馆",
+    "category": "文化",
+    "sub_category": "美术馆",
+    "district": "松江",
+    "sub_area": "松江大学城",
+    "address": "上海市松江区松江大学城片区广富林路25号",
+    "location": {
+      "lat": 31.050491,
+      "lng": 121.203715
+    },
+    "business_hours": "10:00-18:00",
+    "avg_price_rmb": 72,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "美术馆",
+      "亲子友好",
+      "人文气质",
+      "小众",
+      "少排队",
+      "拍照出片",
+      "讲解友好"
+    ],
+    "highlights": [
+      "内容密度高",
+      "适合亲子学习"
+    ],
+    "crowd_level": 5,
+    "queue_level": 2,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 4 号线",
+    "rating_hint": 4.5
+  },
+  {
+    "poi_id": "P_0230",
+    "name": "水岸健走线徐汇",
+    "category": "运动",
+    "sub_category": "球类",
+    "district": "徐汇",
+    "sub_area": "衡山路",
+    "address": "上海市徐汇区衡山路片区衡山路83号",
+    "location": {
+      "lat": 31.201602,
+      "lng": 121.45544
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 89,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "球类",
+      "亲子友好",
+      "户外",
+      "淋浴方便"
+    ],
+    "highlights": [
+      "设备新",
+      "适合晨间"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": false,
+    "transit": "停车方便",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0231",
+    "name": "南京西路沪味食社·旗舰店",
+    "category": "餐饮",
+    "sub_category": "本帮菜",
+    "district": "静安",
+    "sub_area": "南京西路",
+    "address": "上海市静安区南京西路片区南京西路104号",
+    "location": {
+      "lat": 31.236788,
+      "lng": 121.460822
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 248,
+    "stay_time_min": 60,
+    "recommended_duration_min": 60,
+    "tags": [
+      "本帮菜",
+      "夜宵",
+      "宠物友好",
+      "小众",
+      "少排队",
+      "排队稳定"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "套餐划算",
+      "适合聊天"
+    ],
+    "crowd_level": 1,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.9
+  },
+  {
+    "poi_id": "P_0232",
+    "name": "长宁古北·生活广场",
+    "category": "购物",
+    "sub_category": "买手店",
+    "district": "长宁",
+    "sub_area": "古北",
+    "address": "上海市长宁区古北片区天山路80号",
+    "location": {
+      "lat": 31.196038,
+      "lng": 121.394322
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 163,
+    "stay_time_min": 65,
+    "recommended_duration_min": 65,
+    "tags": [
+      "买手店",
+      "亲子友好",
+      "价格刺客",
+      "品牌集合",
+      "少排队"
+    ],
+    "highlights": [
+      "品牌丰富",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 4,
+    "queue_level": 1,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0233",
+    "name": "桃浦蟹粉面庄·新店",
+    "category": "餐饮",
+    "sub_category": "美食",
+    "district": "普陀",
+    "sub_area": "桃浦",
+    "address": "上海市普陀区桃浦片区光新路97号",
+    "location": {
+      "lat": 31.2816,
+      "lng": 121.385417
+    },
+    "business_hours": "18:00-01:00",
+    "avg_price_rmb": 111,
+    "stay_time_min": 45,
+    "recommended_duration_min": 45,
+    "tags": [
+      "美食",
+      "亲子友好",
+      "夜宵",
+      "宠物友好",
+      "性价比高",
+      "江景",
+      "适合约会"
+    ],
+    "highlights": [
+      "出餐快",
+      "可看江景",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 8 号线",
+    "rating_hint": 4.4
+  },
+  {
+    "poi_id": "P_0234",
+    "name": "鲁迅公园里弄市集·南区",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "虹口",
+    "sub_area": "鲁迅公园",
+    "address": "上海市虹口区鲁迅公园片区四川北路131号",
+    "location": {
+      "lat": 31.266777,
+      "lng": 121.482689
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 247,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "逛街",
+      "人多拥挤",
+      "停车方便",
+      "地铁方便"
+    ],
+    "highlights": [
+      "动线清晰",
+      "可逛可吃",
+      "适合买礼物",
+      "雨天友好"
+    ],
+    "crowd_level": 5,
+    "queue_level": 4,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.0
+  },
+  {
+    "poi_id": "P_0235",
+    "name": "浦东张江·天台花园",
+    "category": "景点",
+    "sub_category": "滨江",
+    "district": "浦东",
+    "sub_area": "张江",
+    "address": "上海市浦东区张江片区世纪大道127号",
+    "location": {
+      "lat": 31.191518,
+      "lng": 121.587878
+    },
+    "business_hours": "10:00-21:00",
+    "avg_price_rmb": 36,
+    "stay_time_min": 50,
+    "recommended_duration_min": 50,
+    "tags": [
+      "滨江",
+      "低强度步行",
+      "少排队",
+      "文化地标",
+      "需要预约"
+    ],
+    "highlights": [
+      "历史感强",
+      "周边咖啡多",
+      "夜景好看",
+      "视野开阔"
+    ],
+    "crowd_level": 4,
+    "queue_level": 2,
+    "reservation_required": true,
+    "indoor": false,
+    "transit": "地铁 2 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0236",
+    "name": "杨浦·城市攀岩馆·主题馆",
+    "category": "娱乐",
+    "sub_category": "演出",
+    "district": "杨浦",
+    "sub_area": "新江湾城",
+    "address": "上海市杨浦区新江湾城片区杨树浦路184号",
+    "location": {
+      "lat": 31.314885,
+      "lng": 121.522626
+    },
+    "business_hours": "14:00-02:00",
+    "avg_price_rmb": 61,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "演出",
+      "互动强",
+      "价格刺客",
+      "少排队",
+      "朋友聚会",
+      "沉浸体验",
+      "解压",
+      "需要预约"
+    ],
+    "highlights": [
+      "互动强",
+      "雨天稳定"
+    ],
+    "crowd_level": 3,
+    "queue_level": 1,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "停车方便",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0237",
+    "name": "静安寺影像中心",
+    "category": "文化",
+    "sub_category": "影像空间",
+    "district": "静安",
+    "sub_area": "静安寺",
+    "address": "上海市静安区静安寺片区北京西路177号",
+    "location": {
+      "lat": 31.221,
+      "lng": 121.445643
+    },
+    "business_hours": "13:00-22:00",
+    "avg_price_rmb": 9,
+    "stay_time_min": 80,
+    "recommended_duration_min": 80,
+    "tags": [
+      "影像空间",
+      "书店",
+      "亲子友好",
+      "人文气质",
+      "安静"
+    ],
+    "highlights": [
+      "适合亲子学习",
+      "适合慢逛"
+    ],
+    "crowd_level": 4,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 3.8
+  },
+  {
+    "poi_id": "P_0238",
+    "name": "松江·城市瑜伽房·体验馆",
+    "category": "运动",
+    "sub_category": "球类",
+    "district": "松江",
+    "sub_area": "佘山",
+    "address": "上海市松江区佘山片区辰花路172号",
+    "location": {
+      "lat": 31.09548,
+      "lng": 121.188763
+    },
+    "business_hours": "08:00-22:00",
+    "avg_price_rmb": 121,
+    "stay_time_min": 90,
+    "recommended_duration_min": 90,
+    "tags": [
+      "球类",
+      "人少",
+      "低强度步行",
+      "户外",
+      "新手友好",
+      "江边散步",
+      "骑行友好"
+    ],
+    "highlights": [
+      "休息区充足",
+      "设备新",
+      "适合晨间"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "公交接驳",
+    "rating_hint": 3.6
+  },
+  {
+    "poi_id": "P_0239",
+    "name": "桂香里闵行",
+    "category": "餐饮",
+    "sub_category": "轻晚餐",
+    "district": "闵行",
+    "sub_area": "颛桥",
+    "address": "上海市闵行区颛桥片区七莘路213号",
+    "location": {
+      "lat": 31.067739,
+      "lng": 121.395449
+    },
+    "business_hours": "17:30-23:30",
+    "avg_price_rmb": 63,
+    "stay_time_min": 55,
+    "recommended_duration_min": 55,
+    "tags": [
+      "轻晚餐",
+      "人多拥挤",
+      "价格刺客",
+      "咖啡甜品"
+    ],
+    "highlights": [
+      "出餐快",
+      "套餐划算",
+      "招牌菜稳定"
+    ],
+    "crowd_level": 5,
+    "queue_level": 5,
+    "reservation_required": true,
+    "indoor": true,
+    "transit": "地铁 12 号线",
+    "rating_hint": 4.3
+  },
+  {
+    "poi_id": "P_0240",
+    "name": "共康里弄市集·精选馆",
+    "category": "购物",
+    "sub_category": "逛街",
+    "district": "宝山",
+    "sub_area": "共康",
+    "address": "上海市宝山区共康片区沪太路235号",
+    "location": {
+      "lat": 31.323231,
+      "lng": 121.44947
+    },
+    "business_hours": "11:00-22:00",
+    "avg_price_rmb": 75,
+    "stay_time_min": 75,
+    "recommended_duration_min": 75,
+    "tags": [
+      "逛街",
+      "价格刺客",
+      "伴手礼",
+      "停车方便",
+      "地铁方便",
+      "雨天可去",
+      "餐饮丰富"
+    ],
+    "highlights": [
+      "动线清晰",
+      "品牌丰富",
+      "雨天友好"
+    ],
+    "crowd_level": 1,
+    "queue_level": 3,
+    "reservation_required": false,
+    "indoor": true,
+    "transit": "地铁 2 号线",
+    "rating_hint": 3.9
+  }
+]
